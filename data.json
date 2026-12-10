@@ -1,0 +1,113 @@
+{
+ "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
+ "verificado": "2026-12-10T10:20:00-05:00",
+ "aviso": {
+  "tono": "info",
+  "titulo": "Es un proyecto de ley, no una norma vigente.",
+  "texto": "Mientras no se apruebe y sancione, siguen aplicándose las normas actuales."
+ },
+ "tramite": {
+  "radicado": "PL 477/2026 Cámara · 328/2026 Senado",
+  "pasos": [
+   {
+    "t": "Radicación",
+    "f": "29 oct",
+    "d": "Cámara de Representantes",
+    "s": "done"
+   },
+   {
+    "t": "Primer debate",
+    "f": "3 y 4 dic",
+    "d": "Comisiones económicas: cerca de 132 de 152 artículos aprobados",
+    "s": "done"
+   },
+   {
+    "t": "Ponencia para plenarias",
+    "f": "11 dic (previsto)",
+    "d": "Ajustes en concertación",
+    "s": "now"
+   },
+   {
+    "t": "Segundo debate",
+    "f": "14 al 16 dic (previsto)",
+    "d": "Plenarias de Senado y Cámara",
+    "s": "next"
+   },
+   {
+    "t": "Conciliación y sanción",
+    "f": "Por definir",
+    "d": "Extras previstas el 17 y 18 dic",
+    "s": "next"
+   },
+   {
+    "t": "Vigencia buscada",
+    "f": "1 ene 2027",
+    "d": "Meta del Gobierno",
+    "s": "next"
+   }
+  ],
+  "movimiento": {
+   "titulo": "Lo que dejó el primer debate",
+   "puntos": [
+    "Empresas: la tarifa general sigue en 35 %, con sobretasa de 5 puntos entre 2027 y 2030 para rentas líquidas de 38.000 UVT o más.",
+    "Personas naturales: cambia la tabla de renta, con un tramo del 9 % desde 720 UVT.",
+    "Aparecen un impuesto del 3 % a las remesas y el INCAT del 16 % al alojamiento turístico.",
+    "Quedan pendientes la cerveza, las ganancias ocasionales de loterías y apuestas, y el gravamen a los CDT."
+   ],
+   "nota": "Las fechas marcadas como previstas son las que anunció la Cámara de Representantes y pueden moverse.",
+   "enlace": {
+    "texto": "Lee qué aprobaron las comisiones",
+    "url": "https://actualicese.com/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/"
+   }
+  }
+ },
+ "novedades": [
+  {
+   "fecha": "2026-12-10",
+   "texto": "Primera versión del tablero: 32 recursos sobre la Ley de Rescate y 8 complementarios. El trámite espera la ponencia para las plenarias."
+  }
+ ],
+ "recursos":[
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"5 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
+  {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r4","c":1,"ty":"Análisis","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r5","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA del Proyecto de Ley de Rescate Económico"},
+  {"id":"r6","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/devolucion-iva-por-persona-efectiva-ley-rescate-economico/","ti":"Devolución del IVA por persona: EfectIVA en el Proyecto de ley de rescate económico"},
+  {"id":"r7","c":1,"ty":"Análisis","t":["ss"],"s":"ley","u":"/ley-rescate-economico-pago-seguridad-social/","ti":"Cambio en el pago de seguridad social en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"4 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-patrimonio-normalizacion-ley-rescate-economico/","ti":"¿Qué cambiaría en el impuesto al patrimonio y la normalización con la Ley de Rescate Económico?"},
+  {"id":"r9","c":1,"ty":"Análisis","t":["cripto"],"s":"ley","u":"/tributacion-criptoactivos-ley-rescate-economico/","ti":"Tributación de criptoactivos en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r10","c":1,"ty":"Análisis","f":"2026-11-05","t":["sanciones"],"s":"ley","u":"/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/","ti":"Alivios en sanciones e intereses de la Ley de Rescate: sanciones y TMA"},
+  {"id":"r11","c":1,"ty":"Análisis","f":"2026-10-31","t":["sanciones"],"s":"ley","u":"/sancion-por-no-facturar-ley-rescate-economico/","ti":"Sanción por no facturar y facturas sin requisitos en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r12","c":1,"ty":"Análisis","t":["ruge"],"s":"ley","u":"/ruge-grandes-inversiones-ley-rescate-economico/","ti":"RUGE: grandes inversiones en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r13","c":1,"ty":"Análisis","f":"2026-10-30","t":["derogatorias"],"s":"ley","u":"/derogatorias-ley-rescate-economico/","ti":"Derogatorias de la Ley de Rescate Económico: ¿cuáles no se explican?"},
+  {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022"},
+  {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %"},
+  {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos"},
+  {"id":"n4","c":2,"ty":"Noticia","f":"2026-12-04","up":"9 dic","t":["tramite"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/","ti":"Proyecto de Ley de Rescate Económico en primer debate: ¿qué aprobaron las comisiones económicas?"},
+  {"id":"n5","c":2,"ty":"Noticia","f":"2026-12-03","t":["tramite","pj","patrimonio","iva"],"s":"ley","u":"/ponencia-de-la-ley-de-rescate-economico-sobretasa-de-renta-fin-del-patrimonio-y-ajustes-al-iva/","ti":"Ponencia del proyecto de Ley de Rescate Económico: sobretasa de renta, fin del patrimonio y ajustes al IVA"},
+  {"id":"n6","c":2,"ty":"Noticia","f":"2026-12-03","t":["iva"],"s":"ley","u":"/ponencia-de-la-ley-de-rescate-economico-propone-pago-diferido-del-iva-para-micro-y-pequenas-empresas/","ti":"Ponencia de la Ley de Rescate Económico propone pago diferido del IVA para micro y pequeñas empresas"},
+  {"id":"n7","c":2,"ty":"Noticia","f":"2026-12-03","t":["consumo"],"s":"ley","u":"/ley-de-rescate-economico-plantea-impuesto-del-3-a-remesas-que-llegan-al-pais/","ti":"Ley de Rescate Económico plantea impuesto del 3 % a remesas que llegan al país"},
+  {"id":"n8","c":2,"ty":"Noticia","f":"2026-12-02","t":["tramite"],"s":"ley","u":"/lista-la-ponencia-de-la-ley-de-rescate-economico-discusion-comenzara-este-jueves/","ti":"Lista la ponencia de la Ley de Rescate Económico; discusión comenzará este jueves"},
+  {"id":"n9","c":2,"ty":"Noticia","f":"2026-11-04","t":["cripto","patrimonio"],"s":"ley","u":"/normalizacion-criptoactivos-5-por-ciento-proyecto-2026/","ti":"Normalización tributaria al 15 % y al 5 % en criptoactivos: esto propone la Ley de Rescate Económico"},
+  {"id":"n10","c":2,"ty":"Noticia","f":"2026-11-05","t":["consumo"],"s":"ley","u":"/impuesto-consumo-licores-cerveza-tabaco-ley-rescate-economico/","ti":"Impuesto al consumo de licores, cerveza y tabaco: ¿qué propone la Ley de Rescate?"},
+  {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
+  {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
+  {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
+  {"id":"g1","c":6,"ty":"Guía","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Guía de la Ley de Rescate Económico en 12 bloques","d":"Del trámite y panorama a las derogatorias: renta, IVA y EfectIVA, seguridad social, patrimonio, criptoactivos, alivios, RUGE y más."},
+  {"id":"q1","c":7,"ty":"Autodiagnóstico","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Autodiagnóstico de cinco preguntas","d":"Está dentro de la Ruta de Actualización de la Ley de Rescate."},
+  {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de rescate económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia, disponible en la Ruta de Actualización."},
+  {"id":"c2","c":8,"ty":"Video","t":["iva","consumo","sanciones"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de Ley 477 de 2026: IVA, impuestos al consumo, alivios tributarios y más","d":"Video disponible en la Ruta de Actualización."},
+  {"id":"k0","c":9,"ty":"Curso","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-tributaria-360-11-decisiones-clave-y-herramientas-practicas/","ti":"Guía Actualícese: Planeación tributaria 360, 11 decisiones clave y herramientas prácticas","d":"Para preparar la planeación tributaria de 2027."},
+  {"id":"k1","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-y-cierre-ano-2026-consultorios-exclusivos-con-diego-guevara/","ti":"Planeación y cierre año 2026: consultorios exclusivos con Diego Guevara"},
+  {"id":"k2","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"/consultorios-actualicese/","ti":"Consultorio tributario en vivo","d":"Transmisión gratuita por Actualícese Video; puedes enviar tu pregunta."},
+  {"id":"t1","c":12,"ty":"Formato","f":"2026-12-03","t":["derogatorias","tramite"],"s":"ley","u":"/cuadro-tematico-normas-afectadas-por-el-proyecto-de-reforma-tributaria-2026-ley-de-rescate-economico/","ti":"[Cuadro temático] Normas afectadas por el proyecto de reforma tributaria 2026 Ley de Rescate Económico"},
+  {"id":"a1","c":14,"ty":"Asistente","t":[],"s":"comp","u":"/santi-actualicese/","ti":"Santi: ayuda al instante","d":"El asistente de ayuda de Actualícese."},
+  {"id":"s1","c":15,"ty":"Herramienta web","t":["pn","pj","ss","patrimonio","iva","consumo","sanciones"],"s":"ley","u":"/simulador-comparativo-ley-rescate-economico-2026/","ti":"Simulador comparativo de la Ley de Rescate Económico 2026","d":"Compara la norma vigente con el proyecto en renta, salud, patrimonio, IVA, consumo y sanciones. No guarda tus datos."},
+  {"id":"s2","c":15,"ty":"Calculadora","t":[],"s":"comp","u":"/convertidor-uvt/","ti":"Convertidor UVT","d":"Las cifras del proyecto vienen en UVT: pásalas a pesos."},
+  {"id":"x1","c":17,"ty":"Experto","t":[],"s":"comp","u":"/asesoria/","ti":"AsesorIA: continúa la conversación con un experto","d":"Desde AsesorIA puedes pasar tu consulta a un experto."},
+  {"id":"ia1","c":18,"ty":"Modelo IA","t":["*"],"s":"ley","u":"/asesoria/","ti":"Modelo de IA Reforma Tributaria 2026","d":"Disponible entre los Modelos IA de AsesorIA."},
+  {"id":"p1","c":19,"ty":"Asistencia","t":[],"s":"comp","u":"/usa-al-maximo-tu-suscripcion/#agenda","ti":"Agenda una asistencia personalizada","d":"Para sacarle el máximo provecho a tu suscripción."},
+  {"id":"ru","c":20,"ty":"Ruta","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Ruta de Actualización de la Ley de Rescate Económico"}
+ ]
+}
