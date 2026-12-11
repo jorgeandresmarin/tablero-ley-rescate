@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-10T10:20:00-05:00",
+ "verificado": "2026-12-11T07:06:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -24,7 +24,7 @@
    {
     "t": "Ponencia para plenarias",
     "f": "11 dic (previsto)",
-    "d": "Ajustes en concertación",
+    "d": "Hacienda concierta ajustes con las bancadas; se presentaría a plenarias el lunes 14 dic",
     "s": "now"
    },
    {
@@ -36,7 +36,7 @@
    {
     "t": "Conciliación y sanción",
     "f": "Por definir",
-    "d": "Extras previstas el 17 y 18 dic",
+    "d": "Ordinarias cierran el 16 dic; el Gobierno podría convocar extras",
     "s": "next"
    },
    {
@@ -62,6 +62,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-11",
+   "texto": "4 recursos agregados: el seguimiento minuto a minuto del trámite, el régimen simple en la ponencia, una conferencia sobre personas jurídicas y el mensaje de urgencia. Sin votaciones nuevas: la ponencia para plenarias se presentaría el 14 dic y el voto se prevé del 14 al 16 dic.",
+   "enlaces": [
+    {
+     "texto": "Seguimiento minuto a minuto",
+     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
+    },
+    {
+     "texto": "Cámara: la semana definitiva",
+     "url": "https://www.camara.gov.co/la-proxima-semana-definitiva-para-la-ley-de-rescate-economico/"
+    },
+    {
+     "texto": "El Tiempo: Hacienda revisa el articulado con los partidos",
+     "url": "https://www.eltiempo.com/economia/ministerio-de-hacienda-revisa-con-partidos-el-articulado-de-la-ley-de-rescate-economico-antes-de-su-segundo-debate-3608505"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-10",
    "texto": "Primera versión del tablero: 32 recursos sobre la Ley de Rescate y 8 complementarios. El trámite espera la ponencia para las plenarias."
@@ -91,6 +109,9 @@
   {"id":"n8","c":2,"ty":"Noticia","f":"2026-12-02","t":["tramite"],"s":"ley","u":"/lista-la-ponencia-de-la-ley-de-rescate-economico-discusion-comenzara-este-jueves/","ti":"Lista la ponencia de la Ley de Rescate Económico; discusión comenzará este jueves"},
   {"id":"n9","c":2,"ty":"Noticia","f":"2026-11-04","t":["cripto","patrimonio"],"s":"ley","u":"/normalizacion-criptoactivos-5-por-ciento-proyecto-2026/","ti":"Normalización tributaria al 15 % y al 5 % en criptoactivos: esto propone la Ley de Rescate Económico"},
   {"id":"n10","c":2,"ty":"Noticia","f":"2026-11-05","t":["consumo"],"s":"ley","u":"/impuesto-consumo-licores-cerveza-tabaco-ley-rescate-economico/","ti":"Impuesto al consumo de licores, cerveza y tabaco: ¿qué propone la Ley de Rescate?"},
+  {"id":"n11","c":2,"ty":"Noticia","f":"2026-12-09","up":"10 dic","t":["tramite"],"s":"ley","u":"/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/","ti":"Seguimiento al trámite de la Ley de Rescate minuto a minuto","d":"Sigue el avance del proyecto en el Congreso con los titulares de los medios, actualizados cada 30 minutos.","agregado":"2026-12-11"},
+  {"id":"n12","c":2,"ty":"Noticia","f":"2026-12-10","t":["pj","pn","sanciones"],"s":"ley","u":"/regimen-simple-reforma-tributaria-2026/","ti":"¿Qué cambiaría en el régimen simple con la reforma tributaria aprobada en primer debate?","d":"Cambios que la ponencia propone al régimen simple: tope de ingresos, tarifas, anticipos, inscripción de oficio y sanción por no declarar.","agregado":"2026-12-11"},
+  {"id":"n13","c":2,"ty":"Noticia","f":"2026-11-04","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radica-mensaje-de-urgencia-para-acelerar-la-ley-de-rescate-economico-en-el-congreso/","ti":"Gobierno Nacional radica mensaje de urgencia para acelerar Ley de Rescate Económico en el Congreso","d":"El Gobierno pidió trámite de urgencia para que las comisiones económicas debatieran el proyecto en sesiones conjuntas.","agregado":"2026-12-11"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
@@ -98,6 +119,7 @@
   {"id":"q1","c":7,"ty":"Autodiagnóstico","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Autodiagnóstico de cinco preguntas","d":"Está dentro de la Ruta de Actualización de la Ley de Rescate."},
   {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de rescate económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia, disponible en la Ruta de Actualización."},
   {"id":"c2","c":8,"ty":"Video","t":["iva","consumo","sanciones"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de Ley 477 de 2026: IVA, impuestos al consumo, alivios tributarios y más","d":"Video disponible en la Ruta de Actualización."},
+  {"id":"c3","c":8,"ty":"Conferencia","f":"2026-11-17","t":["pj","ss","iva","ruge"],"s":"ley","u":"/conferencia-cambios-para-personas-juridicas-propuestos-en-el-proyecto-de-ley-de-rescate-economico/","ti":"[Conferencia] Cambios para personas jurídicas propuestos en el Proyecto de Ley de Rescate Económico","d":"Miguel Ángel Acero repasa lo que el texto radicado cambiaría a las sociedades: tarifa de renta, aportes, IVA, RUGE y alivios.","agregado":"2026-12-11"},
   {"id":"k0","c":9,"ty":"Curso","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-tributaria-360-11-decisiones-clave-y-herramientas-practicas/","ti":"Guía Actualícese: Planeación tributaria 360, 11 decisiones clave y herramientas prácticas","d":"Para preparar la planeación tributaria de 2027."},
   {"id":"k1","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-y-cierre-ano-2026-consultorios-exclusivos-con-diego-guevara/","ti":"Planeación y cierre año 2026: consultorios exclusivos con Diego Guevara"},
   {"id":"k2","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"/consultorios-actualicese/","ti":"Consultorio tributario en vivo","d":"Transmisión gratuita por Actualícese Video; puedes enviar tu pregunta."},
