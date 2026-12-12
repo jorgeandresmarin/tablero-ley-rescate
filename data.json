@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-11T07:06:00-05:00",
+ "verificado": "2026-12-12T05:11:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -63,6 +63,24 @@
  },
  "novedades": [
   {
+   "fecha": "2026-12-12",
+   "texto": "3 recursos agregados: IVA de vehículos híbridos y eléctricos, IVA al software en la nube y el acuerdo previo a la ponencia. Sin votaciones nuevas: aún no hay confirmación oficial de que la ponencia para plenarias se haya radicado; Hacienda pide aprobar el proyecto en las plenarias de la semana del 14 dic.",
+   "enlaces": [
+    {
+     "texto": "IVA al software en la nube",
+     "url": "https://actualicese.com/ley-de-rescate-economico-cambios-propuestos-en-el-iva-al-software-en-la-nube/"
+    },
+    {
+     "texto": "Vehículos híbridos y eléctricos",
+     "url": "https://actualicese.com/reforma-tributaria-2026-vehiculos-hibridos-electricos/"
+    },
+    {
+     "texto": "Portafolio: Hacienda presiona por la aprobación",
+     "url": "https://www.portafolio.co/economia/minhacienda-presiona-al-congreso-para-aprobar-la-ley-de-rescate-ante-el-deterioro-de-las-cuentas-publicas-508136"
+    }
+   ]
+  },
+  {
    "fecha": "2026-12-11",
    "texto": "4 recursos agregados: el seguimiento minuto a minuto del trámite, el régimen simple en la ponencia, una conferencia sobre personas jurídicas y el mensaje de urgencia. Sin votaciones nuevas: la ponencia para plenarias se presentaría el 14 dic y el voto se prevé del 14 al 16 dic.",
    "enlaces": [
@@ -112,6 +130,9 @@
   {"id":"n11","c":2,"ty":"Noticia","f":"2026-12-09","up":"10 dic","t":["tramite"],"s":"ley","u":"/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/","ti":"Seguimiento al trámite de la Ley de Rescate minuto a minuto","d":"Sigue el avance del proyecto en el Congreso con los titulares de los medios, actualizados cada 30 minutos.","agregado":"2026-12-11"},
   {"id":"n12","c":2,"ty":"Noticia","f":"2026-12-10","t":["pj","pn","sanciones"],"s":"ley","u":"/regimen-simple-reforma-tributaria-2026/","ti":"¿Qué cambiaría en el régimen simple con la reforma tributaria aprobada en primer debate?","d":"Cambios que la ponencia propone al régimen simple: tope de ingresos, tarifas, anticipos, inscripción de oficio y sanción por no declarar.","agregado":"2026-12-11"},
   {"id":"n13","c":2,"ty":"Noticia","f":"2026-11-04","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radica-mensaje-de-urgencia-para-acelerar-la-ley-de-rescate-economico-en-el-congreso/","ti":"Gobierno Nacional radica mensaje de urgencia para acelerar Ley de Rescate Económico en el Congreso","d":"El Gobierno pidió trámite de urgencia para que las comisiones económicas debatieran el proyecto en sesiones conjuntas.","agregado":"2026-12-11"},
+  {"id":"n14","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva"],"s":"ley","u":"/reforma-tributaria-2026-vehiculos-hibridos-electricos/","ti":"¿Qué beneficios tributarios de los vehículos híbridos y eléctricos modificaría la reforma tributaria?","d":"La ponencia subiría el IVA de algunos vehículos híbridos y eléctricos y quitaría la exclusión de la Ley 1715 para livianos particulares.","agregado":"2026-12-12"},
+  {"id":"n15","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva","derogatorias"],"s":"ley","u":"/ley-de-rescate-economico-cambios-propuestos-en-el-iva-al-software-en-la-nube/","ti":"Ley de Rescate Económico: cambios propuestos en el IVA al software en la nube","d":"El proyecto derogaría exclusiones del artículo 476 del ET, y la nube, el hosting y cierto software quedarían gravados al 19 %.","agregado":"2026-12-12"},
+  {"id":"n16","c":2,"ty":"Noticia","f":"2026-12-01","t":["tramite","iva","pj","ss","consumo"],"s":"ley","u":"/acuerdo-por-la-ley-de-rescate-economico-gobierno-y-congreso-eliminan-iva-a-la-canasta-familiar-y-gravan-a-grandes-empresas/","ti":"Acuerdo por la Ley de Rescate Económico: Gobierno y Congreso eliminan IVA a la canasta familiar y gravan a grandes empresas","d":"El acuerdo previo a la ponencia de primer debate: qué IVA se descartó y cómo se compensaría el recaudo con las grandes empresas.","agregado":"2026-12-12"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
