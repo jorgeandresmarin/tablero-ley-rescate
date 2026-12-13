@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-12T05:11:00-05:00",
+ "verificado": "2026-12-13T05:11:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -23,8 +23,8 @@
    },
    {
     "t": "Ponencia para plenarias",
-    "f": "11 dic (previsto)",
-    "d": "Hacienda concierta ajustes con las bancadas; se presentaría a plenarias el lunes 14 dic",
+    "f": "14 dic (previsto)",
+    "d": "Hacienda negocia ajustes con las bancadas; se radicaría el lunes 14 dic",
     "s": "now"
    },
    {
@@ -62,6 +62,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-13",
+   "texto": "6 recursos agregados: retención en la fuente sobre rentas de trabajo, IVA a la tecnología y los negocios digitales, dos notas y dos conferencias sobre renta de personas naturales. Sin votaciones nuevas ni confirmación oficial de que la ponencia para plenarias se haya radicado; según Valora Analitik, se radicaría el lunes 14 dic.",
+   "enlaces": [
+    {
+     "texto": "Retención sobre rentas de trabajo",
+     "url": "https://actualicese.com/retencion-fuente-rentas-trabajo-ley-rescate-economico/"
+    },
+    {
+     "texto": "Conferencia: efectos en personas naturales",
+     "url": "https://actualicese.com/conferencia-efectos-del-proyecto-de-rescate-economico-en-la-tributacion-de-personas-naturales/"
+    },
+    {
+     "texto": "Valora Analitik: la falta de ponencia frena las plenarias",
+     "url": "https://www.valoraanalitik.com/reforma-tributaria-a-contrarreloj-la-falta-de-ponencia-frena-el-inicio-del-debate-en-las-plenarias-del-congreso/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-12",
    "texto": "3 recursos agregados: IVA de vehículos híbridos y eléctricos, IVA al software en la nube y el acuerdo previo a la ponencia. Sin votaciones nuevas: aún no hay confirmación oficial de que la ponencia para plenarias se haya radicado; Hacienda pide aprobar el proyecto en las plenarias de la semana del 14 dic.",
@@ -117,6 +135,8 @@
   {"id":"r11","c":1,"ty":"Análisis","f":"2026-10-31","t":["sanciones"],"s":"ley","u":"/sancion-por-no-facturar-ley-rescate-economico/","ti":"Sanción por no facturar y facturas sin requisitos en el Proyecto de Ley de Rescate Económico"},
   {"id":"r12","c":1,"ty":"Análisis","t":["ruge"],"s":"ley","u":"/ruge-grandes-inversiones-ley-rescate-economico/","ti":"RUGE: grandes inversiones en el Proyecto de Ley de Rescate Económico"},
   {"id":"r13","c":1,"ty":"Análisis","f":"2026-10-30","t":["derogatorias"],"s":"ley","u":"/derogatorias-ley-rescate-economico/","ti":"Derogatorias de la Ley de Rescate Económico: ¿cuáles no se explican?"},
+  {"id":"r14","c":1,"ty":"Análisis","f":"2026-11-04","up":"6 nov","t":["pn"],"s":"ley","u":"/retencion-fuente-rentas-trabajo-ley-rescate-economico/","ti":"Retención en la fuente sobre rentas de trabajo: qué propone la Ley de Rescate Económico de 2026","d":"Cómo cambiaría la retención sobre rentas de trabajo si se aprueba el proyecto: umbral de 65 UVT y primer tramo del 9 %, con ejemplos.","agregado":"2026-12-13"},
+  {"id":"r15","c":1,"ty":"Análisis","f":"2026-11-04","up":"10 nov","t":["iva","derogatorias"],"s":"ley","u":"/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/","ti":"Cambios en el IVA para tecnología y negocios digitales: Ley de Rescate Económico","d":"El IVA que propone el texto radicado para importaciones de bajo valor, software, nube, internet residencial, vehículos eléctricos y apuestas en línea.","agregado":"2026-12-13"},
   {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022"},
   {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %"},
   {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos"},
@@ -133,14 +153,18 @@
   {"id":"n14","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva"],"s":"ley","u":"/reforma-tributaria-2026-vehiculos-hibridos-electricos/","ti":"¿Qué beneficios tributarios de los vehículos híbridos y eléctricos modificaría la reforma tributaria?","d":"La ponencia subiría el IVA de algunos vehículos híbridos y eléctricos y quitaría la exclusión de la Ley 1715 para livianos particulares.","agregado":"2026-12-12"},
   {"id":"n15","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva","derogatorias"],"s":"ley","u":"/ley-de-rescate-economico-cambios-propuestos-en-el-iva-al-software-en-la-nube/","ti":"Ley de Rescate Económico: cambios propuestos en el IVA al software en la nube","d":"El proyecto derogaría exclusiones del artículo 476 del ET, y la nube, el hosting y cierto software quedarían gravados al 19 %.","agregado":"2026-12-12"},
   {"id":"n16","c":2,"ty":"Noticia","f":"2026-12-01","t":["tramite","iva","pj","ss","consumo"],"s":"ley","u":"/acuerdo-por-la-ley-de-rescate-economico-gobierno-y-congreso-eliminan-iva-a-la-canasta-familiar-y-gravan-a-grandes-empresas/","ti":"Acuerdo por la Ley de Rescate Económico: Gobierno y Congreso eliminan IVA a la canasta familiar y gravan a grandes empresas","d":"El acuerdo previo a la ponencia de primer debate: qué IVA se descartó y cómo se compensaría el recaudo con las grandes empresas.","agregado":"2026-12-12"},
+  {"id":"n17","c":2,"ty":"Noticia","f":"2026-10-30","up":"6 nov","t":["pn"],"s":"ley","u":"/ley-de-rescate-economico-propone-bajar-umbral-del-impuesto-de-renta-y-mas-personas-naturales-pagarian/","ti":"Ley de Rescate Económico propone bajar umbral del impuesto de renta y más personas naturales pagarían","d":"El texto radicado bajaría el tramo exento de 1.090 a 720 UVT y crearía una tarifa inicial del 9 %.","agregado":"2026-12-13"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
+  {"id":"e3","c":4,"ty":"Reportaje","f":"2026-11-18","up":"19 nov","t":["pn"],"s":"ley","u":"/modificaciones-del-proyecto-de-ley-de-rescate-economico-que-afectan-la-renta-de-personas-naturales/","ti":"Modificaciones del Proyecto de Ley de Rescate Económico que afectan la renta de personas naturales","d":"Juan Fernando Mejía explica el tramo del 9 %, los nuevos límites a las rentas exentas y el fin de la deducción por dependientes.","agregado":"2026-12-13"},
   {"id":"g1","c":6,"ty":"Guía","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Guía de la Ley de Rescate Económico en 12 bloques","d":"Del trámite y panorama a las derogatorias: renta, IVA y EfectIVA, seguridad social, patrimonio, criptoactivos, alivios, RUGE y más."},
   {"id":"q1","c":7,"ty":"Autodiagnóstico","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Autodiagnóstico de cinco preguntas","d":"Está dentro de la Ruta de Actualización de la Ley de Rescate."},
   {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de rescate económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia, disponible en la Ruta de Actualización."},
   {"id":"c2","c":8,"ty":"Video","t":["iva","consumo","sanciones"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de Ley 477 de 2026: IVA, impuestos al consumo, alivios tributarios y más","d":"Video disponible en la Ruta de Actualización."},
   {"id":"c3","c":8,"ty":"Conferencia","f":"2026-11-17","t":["pj","ss","iva","ruge"],"s":"ley","u":"/conferencia-cambios-para-personas-juridicas-propuestos-en-el-proyecto-de-ley-de-rescate-economico/","ti":"[Conferencia] Cambios para personas jurídicas propuestos en el Proyecto de Ley de Rescate Económico","d":"Miguel Ángel Acero repasa lo que el texto radicado cambiaría a las sociedades: tarifa de renta, aportes, IVA, RUGE y alivios.","agregado":"2026-12-11"},
+  {"id":"c4","c":8,"ty":"Conferencia","f":"2026-11-17","up":"18 nov","t":["pn","patrimonio","iva","ss"],"s":"ley","u":"/conferencia-renta-de-personas-naturales-bajo-la-ley-de-rescate-economico-tarifas-y-cambios-propuestos/","ti":"[Conferencia] Renta de personas naturales bajo la Ley de Rescate Económico: tarifas y cambios propuestos","d":"Miguel Ángel García López repasa tarifas, renta exenta laboral, retención, patrimonio y aportes a seguridad social del texto radicado.","agregado":"2026-12-13"},
+  {"id":"c5","c":8,"ty":"Conferencia","f":"2026-12-04","up":"5 dic","t":["pn","ss","patrimonio"],"s":"ley","u":"/conferencia-efectos-del-proyecto-de-rescate-economico-en-la-tributacion-de-personas-naturales/","ti":"[Conferencia] Efectos del Proyecto de Rescate Económico en la tributación de personas naturales","d":"Lynda Quijano analiza renta exenta, dependientes, retención, aportes a salud, patrimonio y normalización para personas naturales.","agregado":"2026-12-13"},
   {"id":"k0","c":9,"ty":"Curso","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-tributaria-360-11-decisiones-clave-y-herramientas-practicas/","ti":"Guía Actualícese: Planeación tributaria 360, 11 decisiones clave y herramientas prácticas","d":"Para preparar la planeación tributaria de 2027."},
   {"id":"k1","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-y-cierre-ano-2026-consultorios-exclusivos-con-diego-guevara/","ti":"Planeación y cierre año 2026: consultorios exclusivos con Diego Guevara"},
   {"id":"k2","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"/consultorios-actualicese/","ti":"Consultorio tributario en vivo","d":"Transmisión gratuita por Actualícese Video; puedes enviar tu pregunta."},
