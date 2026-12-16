@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-15T05:10:00-05:00",
+ "verificado": "2026-12-16T05:09:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -29,14 +29,20 @@
    },
    {
     "t": "Segundo debate",
-    "f": "15 y 16 dic (previsto)",
-    "d": "Plenarias de Senado y Cámara desde el martes 15; basta mayoría simple para aprobarlo",
+    "f": "Desde 15 dic",
+    "d": "Las plenarias votaron impedimentos el 15 dic; el articulado sigue sin votarse",
     "s": "now"
+   },
+   {
+    "t": "Sesiones extraordinarias",
+    "f": "17 al 21 dic",
+    "d": "Decreto 1948 del 15 dic: el Congreso seguiría con este proyecto y su conciliación",
+    "s": "next"
    },
    {
     "t": "Conciliación y sanción",
     "f": "Por definir",
-    "d": "Ordinarias cierran el 16 dic; podrían convocarse extras antes de fin de año",
+    "d": "Si los textos de Senado y Cámara difieren se concilian; luego viene la sanción",
     "s": "next"
    },
    {
@@ -47,14 +53,14 @@
    }
   ],
   "movimiento": {
-   "titulo": "Lo que trae la ponencia para plenarias",
+   "titulo": "Así arrancó el segundo debate",
    "puntos": [
-    "Se radicó el 14 dic en Senado y Cámara y, en lo esencial, mantiene el texto que aprobaron las comisiones económicas.",
-    "El desmonte del subsidio al ACPM y de los descuentos del SOAT sigue en el texto; las plenarias decidirían su suerte con proposiciones.",
-    "Propone una nueva contribución a cargo de generadores, transmisores, operadores de red y comercializadores de energía desde el 1 de julio de 2027.",
-    "El alza del impuesto al consumo de la cerveza empezaría el 1 de mayo de 2027."
+    "Las plenarias de Senado y Cámara abrieron el segundo debate el 15 dic; la jornada se fue en votar impedimentos y escuchar las ponencias.",
+    "Al cierre del 15 dic no se había votado ningún artículo: quedaban pendientes el articulado y las proposiciones.",
+    "El Decreto 1948 del 15 dic convoca al Congreso a sesiones extraordinarias del 17 al 21 dic para continuar este trámite y su conciliación.",
+    "El texto en discusión mantiene en lo esencial lo aprobado en primer debate; los ajustes acordados llegarían por proposiciones."
    ],
-   "nota": "Nada de esto es ley todavía: las plenarias pueden cambiar el texto. Las fechas previstas salen de anuncios del Gobierno y de congresistas citados por medios nacionales.",
+   "nota": "Nada de esto es ley todavía: el proyecto aún debe aprobarse en las dos plenarias, conciliarse si hay diferencias y sancionarse. Las fechas de las extras salen de medios nacionales que citan el decreto.",
    "enlace": {
     "texto": "Sigue el trámite minuto a minuto",
     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
@@ -62,6 +68,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-16",
+   "texto": "5 recursos agregados: la ponencia de 161 artículos, retenciones en el régimen simple, el componente inflacionario de los CDT, un reportaje y una conferencia sobre aportes a salud. Las plenarias abrieron el segundo debate el 15 dic, pero solo votaron impedimentos; el Decreto 1948 convoca a sesiones extraordinarias del 17 al 21 dic.",
+   "enlaces": [
+    {
+     "texto": "La ponencia de 161 artículos",
+     "url": "https://actualicese.com/ley-de-rescate-economico-avanza-a-segundo-debate-con-161-articulos-y-cambios-en-impuestos-salud-y-energia/"
+    },
+    {
+     "texto": "El Tiempo: decreto de extras hasta el 21 dic",
+     "url": "https://www.eltiempo.com/politica/congreso/gobierno-expide-decreto-para-que-congreso-se-vaya-a-sesiones-extraordinarias-hasta-el-21-de-diciembre-para-debatir-ley-de-rescate-y-proyecto-del-cne-3609686"
+    },
+    {
+     "texto": "Infobae: el Congreso, citado a extras",
+     "url": "https://www.infobae.com/colombia/2026/12/16/gobierno-cito-al-congreso-a-sesiones-extraordinarias-hasta-el-21-de-diciembre-para-aprobar-la-ley-de-rescate-economico/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-15",
    "texto": "2 recursos agregados: la tributación de energías renovables en el proyecto y una masterclass de planeación tributaria 2027 con IA. La ponencia para plenarias se radicó el 14 dic en Senado y Cámara; según la prensa, el segundo debate arrancaría el martes 15 dic.",
@@ -158,7 +182,7 @@
   }
  ],
  "recursos":[
-  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"11 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"15 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
   {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
   {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
   {"id":"r4","c":1,"ty":"Análisis","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
@@ -192,11 +216,15 @@
   {"id":"n17","c":2,"ty":"Noticia","f":"2026-10-30","up":"6 nov","t":["pn"],"s":"ley","u":"/ley-de-rescate-economico-propone-bajar-umbral-del-impuesto-de-renta-y-mas-personas-naturales-pagarian/","ti":"Ley de Rescate Económico propone bajar umbral del impuesto de renta y más personas naturales pagarían","d":"El texto radicado bajaría el tramo exento de 1.090 a 720 UVT y crearía una tarifa inicial del 9 %.","agregado":"2026-12-13"},
   {"id":"n18","c":2,"ty":"Noticia","f":"2026-11-05","up":"6 nov","t":["consumo"],"s":"ley","u":"/impuesto-a-las-bebidas-azucaradas-en-2028-cambios-del-proyecto-de-ley-de-rescate-economico/","ti":"Impuesto a las bebidas azucaradas en 2028: cambios del Proyecto de Ley de Rescate Económico","d":"El texto radicado renombraría el tributo, gravaría también las bebidas con edulcorante y subiría las tarifas por 100 ml desde 2028.","agregado":"2026-12-14"},
   {"id":"n19","c":2,"ty":"Noticia","f":"2026-10-30","up":"6 nov","t":["iva"],"s":"ley","u":"/ley-de-rescate-economico-crearia-efectiva-nuevo-modelo-de-devolucion-para-mitigar-el-golpe-del-iva-al-19/","ti":"Ley de Rescate Económico crearía EfectIVA; nuevo modelo de devolución para mitigar el golpe del IVA al 19 %","d":"El texto radicado devolvería a hogares de menores ingresos entre el 30 % y el 100 % del IVA pagado, desde 2028.","agregado":"2026-12-14"},
+  {"id":"n20","c":2,"ty":"Noticia","f":"2026-12-15","t":["tramite","iva","ss","consumo"],"s":"ley","u":"/ley-de-rescate-economico-avanza-a-segundo-debate-con-161-articulos-y-cambios-en-impuestos-salud-y-energia/","ti":"Ley de Rescate Económico avanza a segundo debate con 161 artículos y cambios en impuestos, salud y energía","d":"La ponencia para plenarias: 161 artículos, contribución del sector eléctrico desde julio de 2027, aportes a salud y nueva fecha para la cerveza.","agregado":"2026-12-16"},
+  {"id":"n21","c":2,"ty":"Noticia","f":"2026-12-15","t":["pj","pn"],"s":"ley","u":"/retenciones-en-el-rst-reforma-tributaria/","ti":"Reforma tributaria: 3 posibles cambios en retenciones para contribuyentes del RST","d":"El proyecto tocaría el artículo 911 del ET: autorretenciones de proveedores, pagos a no residentes y reintegro de retenciones indebidas en el régimen simple.","agregado":"2026-12-16"},
+  {"id":"n22","c":2,"ty":"Noticia","f":"2026-12-14","up":"15 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-reforma-tributaria/","ti":"¿Los CDT tendrán impuesto con la reforma tributaria? Lo que cambia con el componente inflacionario","d":"El texto aprobado en primer debate derogaría las normas que dejan fuera de la renta el componente inflacionario de los rendimientos financieros.","agregado":"2026-12-16"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
   {"id":"e3","c":4,"ty":"Reportaje","f":"2026-11-18","up":"19 nov","t":["pn"],"s":"ley","u":"/modificaciones-del-proyecto-de-ley-de-rescate-economico-que-afectan-la-renta-de-personas-naturales/","ti":"Modificaciones del Proyecto de Ley de Rescate Económico que afectan la renta de personas naturales","d":"Juan Fernando Mejía explica el tramo del 9 %, los nuevos límites a las rentas exentas y el fin de la deducción por dependientes.","agregado":"2026-12-13"},
   {"id":"e4","c":4,"ty":"Reportaje","f":"2026-11-30","up":"1 dic","t":["iva","derogatorias"],"s":"ley","u":"/tributacion-de-energias-renovables-que-cambiaria-con-el-proyecto-de-rescate-economico/","ti":"Tributación de energías renovables: ¿qué cambiaría con el Proyecto de Rescate Económico?","d":"Qué pasaría con el IVA de vehículos eléctricos y paneles solares, y por qué la depreciación acelerada de la Ley 1715 no cambiaría.","agregado":"2026-12-15"},
+  {"id":"e5","c":4,"ty":"Reportaje","f":"2026-11-18","up":"19 nov","t":["ss"],"s":"ley","u":"/ibc-de-independientes-que-propone-la-ley-de-rescate-economico-para-los-aportes-a-salud/","ti":"IBC de independientes: ¿qué propone la Ley de Rescate Económico para los aportes a salud?","d":"Juan Fernando Mejía explica la tabla de cotización a salud por salarios mínimos del artículo 21 y cómo se aplicaría sobre el IBC.","agregado":"2026-12-16"},
   {"id":"g1","c":6,"ty":"Guía","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Guía de la Ley de Rescate Económico en 12 bloques","d":"Del trámite y panorama a las derogatorias: renta, IVA y EfectIVA, seguridad social, patrimonio, criptoactivos, alivios, RUGE y más."},
   {"id":"q1","c":7,"ty":"Autodiagnóstico","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Autodiagnóstico de cinco preguntas","d":"Está dentro de la Ruta de Actualización de la Ley de Rescate."},
   {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de rescate económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia, disponible en la Ruta de Actualización."},
@@ -204,6 +232,7 @@
   {"id":"c3","c":8,"ty":"Conferencia","f":"2026-11-17","t":["pj","ss","iva","ruge"],"s":"ley","u":"/conferencia-cambios-para-personas-juridicas-propuestos-en-el-proyecto-de-ley-de-rescate-economico/","ti":"[Conferencia] Cambios para personas jurídicas propuestos en el Proyecto de Ley de Rescate Económico","d":"Miguel Ángel Acero repasa lo que el texto radicado cambiaría a las sociedades: tarifa de renta, aportes, IVA, RUGE y alivios.","agregado":"2026-12-11"},
   {"id":"c4","c":8,"ty":"Conferencia","f":"2026-11-17","up":"18 nov","t":["pn","patrimonio","iva","ss"],"s":"ley","u":"/conferencia-renta-de-personas-naturales-bajo-la-ley-de-rescate-economico-tarifas-y-cambios-propuestos/","ti":"[Conferencia] Renta de personas naturales bajo la Ley de Rescate Económico: tarifas y cambios propuestos","d":"Miguel Ángel García López repasa tarifas, renta exenta laboral, retención, patrimonio y aportes a seguridad social del texto radicado.","agregado":"2026-12-13"},
   {"id":"c5","c":8,"ty":"Conferencia","f":"2026-12-04","up":"5 dic","t":["pn","ss","patrimonio"],"s":"ley","u":"/conferencia-efectos-del-proyecto-de-rescate-economico-en-la-tributacion-de-personas-naturales/","ti":"[Conferencia] Efectos del Proyecto de Rescate Económico en la tributación de personas naturales","d":"Lynda Quijano analiza renta exenta, dependientes, retención, aportes a salud, patrimonio y normalización para personas naturales.","agregado":"2026-12-13"},
+  {"id":"c6","c":8,"ty":"Conferencia","f":"2026-11-17","up":"18 nov","t":["ss"],"s":"ley","u":"/conferencia-regimen-de-seguridad-social-frente-a-la-ley-de-rescate-economico-novedades-normativas-y-aplicacion-practica/","ti":"[Conferencia] Régimen de seguridad social frente a la Ley de Rescate Económico: novedades normativas y aplicación práctica","d":"Audrey Rodríguez repasa con casos prácticos y PILA los cambios propuestos a exoneraciones de aportes y a la cotización a salud de dependientes e independientes.","agregado":"2026-12-16"},
   {"id":"k0","c":9,"ty":"Curso","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-tributaria-360-11-decisiones-clave-y-herramientas-practicas/","ti":"Guía Actualícese: Planeación tributaria 360, 11 decisiones clave y herramientas prácticas","d":"Para preparar la planeación tributaria de 2027."},
   {"id":"k1","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"https://academia.actualicese.com/courses/planeacion-y-cierre-ano-2026-consultorios-exclusivos-con-diego-guevara/","ti":"Planeación y cierre año 2026: consultorios exclusivos con Diego Guevara"},
   {"id":"k2","c":10,"ty":"Consultorio","t":[],"s":"comp","u":"/consultorios-exclusivos/","ti":"Consultorio tributario en vivo","d":"Transmisión gratuita por Actualícese Video; puedes enviar tu pregunta."},
