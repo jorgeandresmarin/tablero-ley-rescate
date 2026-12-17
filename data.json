@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-16T05:09:00-05:00",
+ "verificado": "2026-12-17T05:11:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -29,20 +29,20 @@
    },
    {
     "t": "Segundo debate",
-    "f": "Desde 15 dic",
-    "d": "Las plenarias votaron impedimentos el 15 dic; el articulado sigue sin votarse",
+    "f": "15 al 21 dic",
+    "d": "Ambas plenarias aprobaron la ponencia el 16 dic y votan el articulado en extras",
     "s": "now"
    },
    {
-    "t": "Sesiones extraordinarias",
-    "f": "17 al 21 dic",
-    "d": "Decreto 1948 del 15 dic: el Congreso seguiría con este proyecto y su conciliación",
+    "t": "Conciliación",
+    "f": "Por definir",
+    "d": "Si los textos de Senado y Cámara difieren, una comisión accidental los concilia",
     "s": "next"
    },
    {
-    "t": "Conciliación y sanción",
+    "t": "Sanción presidencial",
     "f": "Por definir",
-    "d": "Si los textos de Senado y Cámara difieren se concilian; luego viene la sanción",
+    "d": "Tras la conciliación, el presidente sanciona y la ley se publica en el Diario Oficial",
     "s": "next"
    },
    {
@@ -53,14 +53,14 @@
    }
   ],
   "movimiento": {
-   "titulo": "Así arrancó el segundo debate",
+   "titulo": "Lo que aprobaron las plenarias el 16 dic",
    "puntos": [
-    "Las plenarias de Senado y Cámara abrieron el segundo debate el 15 dic; la jornada se fue en votar impedimentos y escuchar las ponencias.",
-    "Al cierre del 15 dic no se había votado ningún artículo: quedaban pendientes el articulado y las proposiciones.",
-    "El Decreto 1948 del 15 dic convoca al Congreso a sesiones extraordinarias del 17 al 21 dic para continuar este trámite y su conciliación.",
-    "El texto en discusión mantiene en lo esencial lo aprobado en primer debate; los ajustes acordados llegarían por proposiciones."
+    "El Senado aprobó la ponencia por 59 votos contra 32 y un bloque de 33 artículos, con cambios al régimen simple, el 4 por mil y acuerdos de pago.",
+    "El Senado eliminó 13 artículos, entre ellos los del SOAT, el ingreso al productor de combustibles, las cajas de compensación y el impuesto a cigarrillos y vapeadores.",
+    "La Cámara aprobó la ponencia por 105 votos contra 40 y sus primeros artículos, en su mayoría de gasto, regla fiscal y facultades extraordinarias al presidente.",
+    "Cada plenaria ha votado menos de un tercio de los 161 artículos; el debate sigue el 17 dic desde las 9 a. m., en extras hasta el 21 dic."
    ],
-   "nota": "Nada de esto es ley todavía: el proyecto aún debe aprobarse en las dos plenarias, conciliarse si hay diferencias y sancionarse. Las fechas de las extras salen de medios nacionales que citan el decreto.",
+   "nota": "Nada de esto es ley todavía: falta votar el resto del articulado en las dos plenarias, conciliar las diferencias y la sanción presidencial. Las cifras de votos salen de medios nacionales; aún no hay boletín oficial de estas sesiones.",
    "enlace": {
     "texto": "Sigue el trámite minuto a minuto",
     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
@@ -68,6 +68,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-17",
+   "texto": "1 recurso agregado: la vigencia del impuesto al consumo sobre apuestas en línea, que el proyecto gravaría con IVA. Las plenarias aprobaron la ponencia el 16 dic; el Senado votó 33 artículos y eliminó 13, la Cámara aprobó sus primeros bloques y el debate sigue el 17 dic.",
+   "enlaces": [
+    {
+     "texto": "El Tiempo: el Senado aprobó 33 artículos y eliminó 13",
+     "url": "https://www.eltiempo.com/politica/congreso/senado-aprobo-33-articulos-de-la-ley-de-rescate-fiscal-y-elimino-13-en-la-segunda-jornada-de-debate-soat-combustibles-y-cajas-de-compensacion-salen-3609958"
+    },
+    {
+     "texto": "El Heraldo: la Cámara aprobó la ponencia 105 a 40",
+     "url": "https://www.elheraldo.co/politica/2026/12/16/plenaria-de-la-camara-aprueba-la-ponencia-positiva-de-la-ley-de-rescate-por-105-votos-a-favor-y-40-en-contra/"
+    },
+    {
+     "texto": "Impuesto a las apuestas por internet",
+     "url": "https://actualicese.com/impuesto-a-las-apuestas-por-internet/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-16",
    "texto": "5 recursos agregados: la ponencia de 161 artículos, retenciones en el régimen simple, el componente inflacionario de los CDT, un reportaje y una conferencia sobre aportes a salud. Las plenarias abrieron el segundo debate el 15 dic, pero solo votaron impedimentos; el Decreto 1948 convoca a sesiones extraordinarias del 17 al 21 dic.",
@@ -219,6 +237,7 @@
   {"id":"n20","c":2,"ty":"Noticia","f":"2026-12-15","t":["tramite","iva","ss","consumo"],"s":"ley","u":"/ley-de-rescate-economico-avanza-a-segundo-debate-con-161-articulos-y-cambios-en-impuestos-salud-y-energia/","ti":"Ley de Rescate Económico avanza a segundo debate con 161 artículos y cambios en impuestos, salud y energía","d":"La ponencia para plenarias: 161 artículos, contribución del sector eléctrico desde julio de 2027, aportes a salud y nueva fecha para la cerveza.","agregado":"2026-12-16"},
   {"id":"n21","c":2,"ty":"Noticia","f":"2026-12-15","t":["pj","pn"],"s":"ley","u":"/retenciones-en-el-rst-reforma-tributaria/","ti":"Reforma tributaria: 3 posibles cambios en retenciones para contribuyentes del RST","d":"El proyecto tocaría el artículo 911 del ET: autorretenciones de proveedores, pagos a no residentes y reintegro de retenciones indebidas en el régimen simple.","agregado":"2026-12-16"},
   {"id":"n22","c":2,"ty":"Noticia","f":"2026-12-14","up":"15 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-reforma-tributaria/","ti":"¿Los CDT tendrán impuesto con la reforma tributaria? Lo que cambia con el componente inflacionario","d":"El texto aprobado en primer debate derogaría las normas que dejan fuera de la renta el componente inflacionario de los rendimientos financieros.","agregado":"2026-12-16"},
+  {"id":"n23","c":2,"ty":"Noticia","f":"2026-12-16","t":["iva","consumo"],"s":"ley","u":"/impuesto-a-las-apuestas-por-internet/","ti":"¿Hasta cuándo rige el impuesto nacional al consumo a los juegos de suerte y azar por internet?","d":"Vigencia del impuesto al consumo sobre juegos de azar en línea, que el proyecto propone gravar con IVA del 19 %.","agregado":"2026-12-17"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
