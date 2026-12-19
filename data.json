@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-18T05:08:00-05:00",
+ "verificado": "2026-12-19T05:18:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -29,20 +29,20 @@
    },
    {
     "t": "Segundo debate",
-    "f": "15 al 21 dic",
-    "d": "El Senado lo aprobó en la madrugada del 18 dic; la Cámara sigue votando el articulado",
-    "s": "now"
+    "f": "15 al 18 dic",
+    "d": "Senado: madrugada del 18 dic (56 a 24). Cámara: noche del 18 dic (102 a 40)",
+    "s": "done"
    },
    {
     "t": "Conciliación",
-    "f": "Por definir",
-    "d": "Solo hará falta si la Cámara no acoge el mismo texto que aprobó el Senado",
-    "s": "next"
+    "f": "Hasta el 21 dic (previsto)",
+    "d": "Los textos difieren: una comisión debe unificarlos y las dos plenarias, aprobarlos",
+    "s": "now"
    },
    {
     "t": "Sanción presidencial",
     "f": "Por definir",
-    "d": "Tras el segundo debate y, si hace falta, la conciliación; luego va al Diario Oficial",
+    "d": "Tras aprobar el texto conciliado; luego se publica en el Diario Oficial",
     "s": "next"
    },
    {
@@ -53,15 +53,15 @@
    }
   ],
   "movimiento": {
-   "titulo": "El Senado aprobó el proyecto en segundo debate",
+   "titulo": "Lo que aprobaron las plenarias",
    "puntos": [
-    "La plenaria del Senado terminó de votar en la madrugada del 18 dic, tras más de 15 horas de sesión: aprobó 148 de los 161 artículos y eliminó 13.",
-    "Sumó además artículos nuevos, entre ellos un descuento del 12 % en las tarifas de las cámaras de comercio para micro y pequeñas empresas.",
-    "Siguen, entre otros, una sobretasa de 5 puntos para empresas de mayores utilidades, el tramo de renta del 9 %, más declarantes e IVA del 19 % a licores.",
-    "Se cayeron, entre otros, el IVA a boletas de espectáculos, los cambios al SOAT y a los combustibles y el traslado de aportes de cajas de compensación a salud.",
-    "La Cámara cerró el 17 dic con 68 artículos aprobados y 11 eliminados; retoma el 18 dic y evalúa acoger el texto del Senado para evitar la conciliación."
+    "La Cámara terminó de votar cerca de la medianoche del 18 dic: 102 votos a favor y 40 en contra. Eliminó 13 de los 161 artículos de la ponencia.",
+    "El Senado lo había aprobado en la madrugada del mismo 18 dic, con 56 votos contra 24; también eliminó 13 artículos y sumó otros nuevos.",
+    "A última hora, la Cámara incluyó un artículo que revive un impuesto a la riqueza, aunque la ponencia eliminaba el impuesto al patrimonio desde 2027.",
+    "Entre lo aprobado están el IVA del 19 % a licores, nuevos impuestos a la cerveza y a la energía y facultades para recortar gastos del Estado.",
+    "Como los textos difieren, una comisión de conciliación debe unificarlos y ambas plenarias aprobar el resultado; las sesiones extras van hasta el 21 dic."
    ],
-   "nota": "Nada de esto es ley todavía: falta que la Cámara termine de votar, conciliar los textos si difieren y la sanción presidencial. Las cifras salen de medios nacionales; aún no hay boletín oficial de la votación final del Senado.",
+   "nota": "Nada de esto es ley todavía: falta conciliar los dos textos, que ambas plenarias aprueben el texto conciliado y la sanción presidencial. Las cifras salen de medios nacionales; aún no hay boletín oficial de la votación final de la Cámara.",
    "enlace": {
     "texto": "Sigue el trámite minuto a minuto",
     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
@@ -69,6 +69,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-19",
+   "texto": "6 recursos agregados: lo que aprobó el Senado, los artículos que se cayeron, el IVA del 5 % a la nube, el efecto en asalariados, las sesiones extras y la radicación. La Cámara aprobó el proyecto en la noche del 18 dic; como su texto difiere del Senado, falta la conciliación, prevista a más tardar el 21 dic.",
+   "enlaces": [
+    {
+     "texto": "El Tiempo: la Cámara aprobó la ley 102 a 40",
+     "url": "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3610276"
+    },
+    {
+     "texto": "Semana: ahora viene la conciliación",
+     "url": "https://www.semana.com/economia/macroeconomia/articulo/camara-aprobo-ley-de-rescate-y-revivio-impuesto-a-la-riqueza-sigue-conciliacion-con-el-texto-del-senado/202638/"
+    },
+    {
+     "texto": "Lo que aprobó el Senado",
+     "url": "https://actualicese.com/senado-aprueba-la-ley-de-rescate-economico-con-alzas-en-licores-cigarrillos-salud-y-renta/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-18",
    "texto": "1 recurso agregado: cómo afectaría la reforma a los trabajadores independientes. El Senado aprobó el proyecto en segundo debate en la madrugada del 18 dic; la Cámara sigue votando y evalúa acoger el mismo texto para evitar la conciliación.",
@@ -219,11 +237,11 @@
   }
  ],
  "recursos":[
-  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"17 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"18 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
   {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
   {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
   {"id":"r4","c":1,"ty":"Análisis","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r5","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA del Proyecto de Ley de Rescate Económico"},
+  {"id":"r5","c":1,"ty":"Análisis","up":"17 dic","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA del Proyecto de Ley de Rescate Económico"},
   {"id":"r6","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/devolucion-iva-por-persona-efectiva-ley-rescate-economico/","ti":"Devolución del IVA por persona: EfectIVA en el Proyecto de ley de rescate económico"},
   {"id":"r7","c":1,"ty":"Análisis","t":["ss"],"s":"ley","u":"/ley-rescate-economico-pago-seguridad-social/","ti":"Cambio en el pago de seguridad social en el Proyecto de Ley de Rescate Económico"},
   {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"4 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-patrimonio-normalizacion-ley-rescate-economico/","ti":"¿Qué cambiaría en el impuesto al patrimonio y la normalización con la Ley de Rescate Económico?"},
@@ -258,6 +276,12 @@
   {"id":"n22","c":2,"ty":"Noticia","f":"2026-12-14","up":"15 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-reforma-tributaria/","ti":"¿Los CDT tendrán impuesto con la reforma tributaria? Lo que cambia con el componente inflacionario","d":"El texto aprobado en primer debate derogaría las normas que dejan fuera de la renta el componente inflacionario de los rendimientos financieros.","agregado":"2026-12-16"},
   {"id":"n23","c":2,"ty":"Noticia","f":"2026-12-16","t":["iva","consumo"],"s":"ley","u":"/impuesto-a-las-apuestas-por-internet/","ti":"¿Hasta cuándo rige el impuesto nacional al consumo a los juegos de suerte y azar por internet?","d":"Vigencia del impuesto al consumo sobre juegos de azar en línea, que el proyecto propone gravar con IVA del 19 %.","agregado":"2026-12-17"},
   {"id":"n24","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-independientes/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores independientes en 2027?","d":"Qué cambiaría para independientes con el texto aprobado en primer debate: tabla de renta, rentas exentas, retención y tope para declarar.","agregado":"2026-12-18"},
+  {"id":"n25","c":2,"ty":"Noticia","f":"2026-12-18","t":["tramite","iva","consumo","ss","pj"],"s":"ley","u":"/senado-aprueba-la-ley-de-rescate-economico-con-alzas-en-licores-cigarrillos-salud-y-renta/","ti":"Senado aprueba la Ley de rescate económico con alzas en licores, cigarrillos, salud y renta","d":"Lo que aprobó la plenaria del Senado: IVA del 19 % a licores, impuestos a cerveza y cigarrillos, aportes a salud y sobretasa de renta.","agregado":"2026-12-19"},
+  {"id":"n26","c":2,"ty":"Noticia","f":"2026-12-17","t":["tramite","consumo","ss"],"s":"ley","u":"/ley-de-rescate-economico-congreso-hunde-cambios-al-soat-combustibles-y-cajas-de-compensacion/","ti":"Ley de rescate económico: Congreso hunde cambios al SOAT, combustibles y cajas de compensación","d":"Los primeros artículos que se cayeron en las plenarias: SOAT, precios de combustibles y cajas de compensación, y cómo baja la meta de recaudo.","agregado":"2026-12-19"},
+  {"id":"n27","c":2,"ty":"Noticia","f":"2026-12-18","t":["iva"],"s":"ley","u":"/iva-del-5-para-la-nube-y-el-software-desde-2028/","ti":"Reforma Tributaria: IVA del 5 % para la nube y el software desde 2028","d":"El artículo 148 del texto del Senado pasaría la nube, el hosting y cierto software de excluidos a IVA del 5 % desde 2028.","agregado":"2026-12-19"},
+  {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-asalariados/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores asalariados en 2027?","d":"Qué cambiaría para asalariados con el texto aprobado en primer debate: tabla de renta, dependientes y aportes a salud, con un caso práctico.","agregado":"2026-12-19"},
+  {"id":"n29","c":2,"ty":"Noticia","f":"2026-12-16","t":["tramite"],"s":"ley","u":"/gobierno-convoca-a-sesiones-extras-hasta-el-21-de-diciembre-para-tramitar-ley-de-rescate-economico/","ti":"Gobierno convoca a sesiones extras hasta el 21 de diciembre para tramitar Ley de rescate económico","d":"El Decreto 1948 de 2026 convocó sesiones extraordinarias del 17 al 21 dic para terminar el segundo debate del proyecto.","agregado":"2026-12-19"},
+  {"id":"n30","c":2,"ty":"Noticia","f":"2026-10-29","up":"6 nov","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radico-ley-de-rescate-economico-ante-el-congreso-para-frenar-el-deficit-fiscal/","ti":"Gobierno Nacional radicó Ley de Rescate Económico ante el Congreso para frenar el déficit fiscal","d":"La radicación del proyecto en la Cámara el 29 oct y el ajuste fiscal que buscaba el Gobierno para 2027.","agregado":"2026-12-19"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
