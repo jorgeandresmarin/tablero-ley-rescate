@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-19T05:18:00-05:00",
+ "verificado": "2026-12-20T05:10:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -35,8 +35,8 @@
    },
    {
     "t": "Conciliación",
-    "f": "Hasta el 21 dic (previsto)",
-    "d": "Los textos difieren: una comisión debe unificarlos y las dos plenarias, aprobarlos",
+    "f": "20 y 21 dic (previsto)",
+    "d": "Unos 30 artículos difieren: el informe se anuncia el 20 dic y se votaría el 21 dic",
     "s": "now"
    },
    {
@@ -59,9 +59,9 @@
     "El Senado lo había aprobado en la madrugada del mismo 18 dic, con 56 votos contra 24; también eliminó 13 artículos y sumó otros nuevos.",
     "A última hora, la Cámara incluyó un artículo que revive un impuesto a la riqueza, aunque la ponencia eliminaba el impuesto al patrimonio desde 2027.",
     "Entre lo aprobado están el IVA del 19 % a licores, nuevos impuestos a la cerveza y a la energía y facultades para recortar gastos del Estado.",
-    "Como los textos difieren, una comisión de conciliación debe unificarlos y ambas plenarias aprobar el resultado; las sesiones extras van hasta el 21 dic."
+    "Unos 30 artículos difieren y deben unificarse en conciliación. Senado y Cámara fueron citados el 20 dic para anunciar el informe; lo votarían el 21 dic."
    ],
-   "nota": "Nada de esto es ley todavía: falta conciliar los dos textos, que ambas plenarias aprueben el texto conciliado y la sanción presidencial. Las cifras salen de medios nacionales; aún no hay boletín oficial de la votación final de la Cámara.",
+   "nota": "Nada de esto es ley todavía: falta que ambas plenarias aprueben el informe de conciliación y la sanción presidencial. Las cifras salen de medios nacionales; aún no hay boletín oficial de la votación final de la Cámara.",
    "enlace": {
     "texto": "Sigue el trámite minuto a minuto",
     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
@@ -69,6 +69,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-20",
+   "texto": "Sin recursos nuevos. Senado y Cámara fueron citados el 20 dic para anunciar el informe de conciliación, que las plenarias votarían el 21 dic, último día de sesiones extras; unos 30 artículos difieren entre los dos textos.",
+   "enlaces": [
+    {
+     "texto": "El Tiempo: citación del 20 dic para anunciar la conciliación",
+     "url": "https://www.eltiempo.com/politica/gobierno/senado-y-camara-fueron-citados-a-sesiones-extraordinarias-este-domingo-para-anunciar-la-conciliacion-de-la-ley-de-rescate-fiscal-3610633"
+    },
+    {
+     "texto": "El Colombiano: las diferencias entre Senado y Cámara",
+     "url": "https://www.elcolombiano.com/negocios/diferencias-ley-de-rescate-senado-camara-que-falta-para-que-entre-en-vigor-la-reforma-JG45078155"
+    },
+    {
+     "texto": "La República: el Senado convocó sesión el domingo",
+     "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-19",
    "texto": "6 recursos agregados: lo que aprobó el Senado, los artículos que se cayeron, el IVA del 5 % a la nube, el efecto en asalariados, las sesiones extras y la radicación. La Cámara aprobó el proyecto en la noche del 18 dic; como su texto difiere del Senado, falta la conciliación, prevista a más tardar el 21 dic.",
