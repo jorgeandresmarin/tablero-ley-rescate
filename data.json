@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-20T05:10:00-05:00",
+ "verificado": "2026-12-21T05:10:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -35,33 +35,33 @@
    },
    {
     "t": "Conciliación",
-    "f": "20 y 21 dic (previsto)",
-    "d": "Unos 30 artículos difieren: el informe se anuncia el 20 dic y se votaría el 21 dic",
-    "s": "now"
+    "f": "20 y 21 dic",
+    "d": "Informe aprobado en la madrugada del 21 dic: Cámara 111 a 42 y Senado 55 a 36",
+    "s": "done"
    },
    {
     "t": "Sanción presidencial",
-    "f": "Por definir",
-    "d": "Tras aprobar el texto conciliado; luego se publica en el Diario Oficial",
-    "s": "next"
+    "f": "Pendiente",
+    "d": "El texto conciliado pasa al presidente; luego se publica en el Diario Oficial",
+    "s": "now"
    },
    {
     "t": "Vigencia buscada",
     "f": "1 ene 2027",
-    "d": "Meta del Gobierno",
+    "d": "Meta del Gobierno; algunas medidas arrancarían después, en 2027 y 2028",
     "s": "next"
    }
   ],
   "movimiento": {
-   "titulo": "Lo que aprobaron las plenarias",
+   "titulo": "Lo que aprobó la conciliación",
    "puntos": [
-    "La Cámara terminó de votar cerca de la medianoche del 18 dic: 102 votos a favor y 40 en contra. Eliminó 13 de los 161 artículos de la ponencia.",
-    "El Senado lo había aprobado en la madrugada del mismo 18 dic, con 56 votos contra 24; también eliminó 13 artículos y sumó otros nuevos.",
-    "A última hora, la Cámara incluyó un artículo que revive un impuesto a la riqueza, aunque la ponencia eliminaba el impuesto al patrimonio desde 2027.",
-    "Entre lo aprobado están el IVA del 19 % a licores, nuevos impuestos a la cerveza y a la energía y facultades para recortar gastos del Estado.",
-    "Unos 30 artículos difieren y deben unificarse en conciliación. Senado y Cámara fueron citados el 20 dic para anunciar el informe; lo votarían el 21 dic."
+    "Las plenarias aprobaron el informe de conciliación en la madrugada del 21 dic: la Cámara con 111 votos contra 42 y el Senado con 55 contra 36.",
+    "En patrimonio se acogió el texto del Senado: se cae el impuesto a la riqueza que había revivido la Cámara y se mantiene la eliminación del impuesto al patrimonio.",
+    "El IVA del 19 % a licores aplicaría desde el 1 de mayo de 2027, y el impuesto a los cigarrillos quedaría en $9.500 por cajetilla de 20.",
+    "Se mantienen las facultades extraordinarias por seis meses para que el Gobierno suprima o fusione entidades del Estado como parte del recorte del gasto.",
+    "El proyecto pasa ahora a sanción presidencial. Cada medida regiría desde la fecha que fije el texto final, una vez se publique en el Diario Oficial."
    ],
-   "nota": "Nada de esto es ley todavía: falta que ambas plenarias aprueben el informe de conciliación y la sanción presidencial. Las cifras salen de medios nacionales; aún no hay boletín oficial de la votación final de la Cámara.",
+   "nota": "Nada de esto es ley todavía: falta la sanción presidencial. Las cifras salen de medios nacionales (El Colombiano, Infobae y El Tiempo); aún no hay boletín oficial del Congreso sobre la votación de la conciliación.",
    "enlace": {
     "texto": "Sigue el trámite minuto a minuto",
     "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
@@ -69,6 +69,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-21",
+   "texto": "Sin recursos nuevos. Senado y Cámara aprobaron el informe de conciliación en la madrugada del 21 dic (Cámara 111 a 42; Senado 55 a 36) y el proyecto pasa a sanción presidencial; se cayó el impuesto a la riqueza que había revivido la Cámara.",
+   "enlaces": [
+    {
+     "texto": "El Colombiano: así quedó el paquete tras la conciliación",
+     "url": "https://www.elcolombiano.com/negocios/congreso-aprobo-ley-rescate-fiscal-impuestos-bolsillo-empresas-II45099526"
+    },
+    {
+     "texto": "Infobae: qué quedó aprobado y qué se eliminó",
+     "url": "https://www.infobae.com/colombia/2026/12/21/congreso-aprobo-la-ley-de-rescate-economico-que-quedo-aprobado-que-cambio-y-que-medidas-se-eliminaron/"
+    },
+    {
+     "texto": "El Tiempo: el presidente celebra la aprobación",
+     "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-celebra-aprobacion-de-la-ley-de-rescate-economico-y-asegura-que-se-logro-sin-acuerdos-politicos-indebidos-3610831"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "texto": "Sin recursos nuevos. Senado y Cámara fueron citados el 20 dic para anunciar el informe de conciliación, que las plenarias votarían el 21 dic, último día de sesiones extras; unos 30 artículos difieren entre los dos textos.",
