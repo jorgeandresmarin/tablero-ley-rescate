@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-21T05:10:00-05:00",
+ "verificado": "2026-12-22T05:08:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -42,13 +42,13 @@
    {
     "t": "Sanción presidencial",
     "f": "Pendiente",
-    "d": "El texto conciliado pasa al presidente; luego se publica en el Diario Oficial",
+    "d": "Texto de 166 artículos; el presidente tiene hasta 20 días hábiles para sancionarlo",
     "s": "now"
    },
    {
     "t": "Vigencia buscada",
     "f": "1 ene 2027",
-    "d": "Meta del Gobierno; algunas medidas arrancarían después, en 2027 y 2028",
+    "d": "Regiría desde su promulgación; varias medidas tienen fechas propias en 2027 y 2028",
     "s": "next"
    }
   ],
@@ -59,16 +59,34 @@
     "En patrimonio se acogió el texto del Senado: se cae el impuesto a la riqueza que había revivido la Cámara y se mantiene la eliminación del impuesto al patrimonio.",
     "El IVA del 19 % a licores aplicaría desde el 1 de mayo de 2027, y el impuesto a los cigarrillos quedaría en $9.500 por cajetilla de 20.",
     "Se mantienen las facultades extraordinarias por seis meses para que el Gobierno suprima o fusione entidades del Estado como parte del recorte del gasto.",
-    "El proyecto pasa ahora a sanción presidencial. Cada medida regiría desde la fecha que fije el texto final, una vez se publique en el Diario Oficial."
+    "El texto conciliado tiene 166 artículos y pasa a sanción presidencial; regiría desde su promulgación, salvo las medidas que fijan una fecha propia."
    ],
-   "nota": "Nada de esto es ley todavía: falta la sanción presidencial. Las cifras salen de medios nacionales (El Colombiano, Infobae y El Tiempo); aún no hay boletín oficial del Congreso sobre la votación de la conciliación.",
+   "nota": "Nada de esto es ley todavía: falta la sanción presidencial. Las votaciones las reportan El Tiempo y El Heraldo; el detalle del texto conciliado viene de Actualícese. Aún no hay fecha oficial de sanción.",
    "enlace": {
-    "texto": "Sigue el trámite minuto a minuto",
-    "url": "https://actualicese.com/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/"
+    "texto": "Lee lo que aprobó la conciliación",
+    "url": "https://actualicese.com/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/"
    }
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-22",
+   "texto": "5 recursos agregados: lo que aprobó la conciliación, la reforma para empresarios, la retención de aportes a contratistas, el tope del IPC al predial y las mascotas en el patrimonio. Aún no hay sanción presidencial: el texto conciliado, de 166 artículos, espera la firma del presidente.",
+   "enlaces": [
+    {
+     "texto": "Lo que aprobó la conciliación",
+     "url": "https://actualicese.com/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/"
+    },
+    {
+     "texto": "Retención de aportes a contratistas desde abril de 2027",
+     "url": "https://actualicese.com/retencion-seguridad-social-contratistas-reforma-tributaria/"
+    },
+    {
+     "texto": "Canal Trece: qué falta para que sea ley",
+     "url": "https://canaltrece.com.co/noticias/ley-de-rescate-economico/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-21",
    "texto": "Sin recursos nuevos. Senado y Cámara aprobaron el informe de conciliación en la madrugada del 21 dic (Cámara 111 a 42; Senado 55 a 36) y el proyecto pasa a sanción presidencial; se cayó el impuesto a la riqueza que había revivido la Cámara.",
@@ -273,7 +291,7 @@
   }
  ],
  "recursos":[
-  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"18 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"21 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
   {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
   {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
   {"id":"r4","c":1,"ty":"Análisis","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
@@ -288,6 +306,8 @@
   {"id":"r13","c":1,"ty":"Análisis","f":"2026-10-30","t":["derogatorias"],"s":"ley","u":"/derogatorias-ley-rescate-economico/","ti":"Derogatorias de la Ley de Rescate Económico: ¿cuáles no se explican?"},
   {"id":"r14","c":1,"ty":"Análisis","f":"2026-11-04","up":"6 nov","t":["pn"],"s":"ley","u":"/retencion-fuente-rentas-trabajo-ley-rescate-economico/","ti":"Retención en la fuente sobre rentas de trabajo: qué propone la Ley de Rescate Económico de 2026","d":"Cómo cambiaría la retención sobre rentas de trabajo si se aprueba el proyecto: umbral de 65 UVT y primer tramo del 9 %, con ejemplos.","agregado":"2026-12-13"},
   {"id":"r15","c":1,"ty":"Análisis","f":"2026-11-04","up":"10 nov","t":["iva","derogatorias"],"s":"ley","u":"/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/","ti":"Cambios en el IVA para tecnología y negocios digitales: Ley de Rescate Económico","d":"El IVA que propone el texto radicado para importaciones de bajo valor, software, nube, internet residencial, vehículos eléctricos y apuestas en línea.","agregado":"2026-12-13"},
+  {"id":"r16","c":1,"ty":"Análisis","f":"2026-12-21","t":["patrimonio"],"s":"ley","u":"/tope-del-ipc-al-predial-ley-de-rescate/","ti":"Tope del IPC al predial: qué propone la Ley de Rescate","d":"El texto conciliado suspendería desde 2027 resoluciones del IGAC sobre actualización catastral y limitaría el alza anual del predial al IPC.","agregado":"2026-12-22"},
+  {"id":"r17","c":1,"ty":"Análisis","f":"2026-12-21","t":["ss","pn"],"s":"ley","u":"/retencion-seguridad-social-contratistas-reforma-tributaria/","ti":"Retención de seguridad social a contratistas en la reforma tributaria: cómo prepararse para 2027","d":"Desde el 1 de abril de 2027, el contratante descontaría de los honorarios y pagaría por PILA los aportes de sus contratistas personas naturales.","agregado":"2026-12-22"},
   {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022"},
   {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %"},
   {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos"},
@@ -298,7 +318,7 @@
   {"id":"n8","c":2,"ty":"Noticia","f":"2026-12-02","t":["tramite"],"s":"ley","u":"/lista-la-ponencia-de-la-ley-de-rescate-economico-discusion-comenzara-este-jueves/","ti":"Lista la ponencia de la Ley de Rescate Económico; discusión comenzará este jueves"},
   {"id":"n9","c":2,"ty":"Noticia","f":"2026-11-04","t":["cripto","patrimonio"],"s":"ley","u":"/normalizacion-criptoactivos-5-por-ciento-proyecto-2026/","ti":"Normalización tributaria al 15 % y al 5 % en criptoactivos: esto propone la Ley de Rescate Económico"},
   {"id":"n10","c":2,"ty":"Noticia","f":"2026-11-05","t":["consumo"],"s":"ley","u":"/impuesto-consumo-licores-cerveza-tabaco-ley-rescate-economico/","ti":"Impuesto al consumo de licores, cerveza y tabaco: ¿qué propone la Ley de Rescate?"},
-  {"id":"n11","c":2,"ty":"Noticia","f":"2026-12-09","up":"10 dic","t":["tramite"],"s":"ley","u":"/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/","ti":"Seguimiento al trámite de la Ley de Rescate minuto a minuto","d":"Sigue el avance del proyecto en el Congreso con los titulares de los medios, actualizados cada 30 minutos.","agregado":"2026-12-11"},
+  {"id":"n11","c":2,"ty":"Noticia","f":"2026-12-09","up":"18 dic","t":["tramite"],"s":"ley","u":"/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/","ti":"Seguimiento al trámite de la Ley de Rescate minuto a minuto","d":"Sigue el avance del proyecto en el Congreso con los titulares de los medios, actualizados cada 30 minutos.","agregado":"2026-12-11"},
   {"id":"n12","c":2,"ty":"Noticia","f":"2026-12-10","t":["pj","pn","sanciones"],"s":"ley","u":"/regimen-simple-reforma-tributaria-2026/","ti":"¿Qué cambiaría en el régimen simple con la reforma tributaria aprobada en primer debate?","d":"Cambios que la ponencia propone al régimen simple: tope de ingresos, tarifas, anticipos, inscripción de oficio y sanción por no declarar.","agregado":"2026-12-11"},
   {"id":"n13","c":2,"ty":"Noticia","f":"2026-11-04","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radica-mensaje-de-urgencia-para-acelerar-la-ley-de-rescate-economico-en-el-congreso/","ti":"Gobierno Nacional radica mensaje de urgencia para acelerar Ley de Rescate Económico en el Congreso","d":"El Gobierno pidió trámite de urgencia para que las comisiones económicas debatieran el proyecto en sesiones conjuntas.","agregado":"2026-12-11"},
   {"id":"n14","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva"],"s":"ley","u":"/reforma-tributaria-2026-vehiculos-hibridos-electricos/","ti":"¿Qué beneficios tributarios de los vehículos híbridos y eléctricos modificaría la reforma tributaria?","d":"La ponencia subiría el IVA de algunos vehículos híbridos y eléctricos y quitaría la exclusión de la Ley 1715 para livianos particulares.","agregado":"2026-12-12"},
@@ -318,6 +338,9 @@
   {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-asalariados/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores asalariados en 2027?","d":"Qué cambiaría para asalariados con el texto aprobado en primer debate: tabla de renta, dependientes y aportes a salud, con un caso práctico.","agregado":"2026-12-19"},
   {"id":"n29","c":2,"ty":"Noticia","f":"2026-12-16","t":["tramite"],"s":"ley","u":"/gobierno-convoca-a-sesiones-extras-hasta-el-21-de-diciembre-para-tramitar-ley-de-rescate-economico/","ti":"Gobierno convoca a sesiones extras hasta el 21 de diciembre para tramitar Ley de rescate económico","d":"El Decreto 1948 de 2026 convocó sesiones extraordinarias del 17 al 21 dic para terminar el segundo debate del proyecto.","agregado":"2026-12-19"},
   {"id":"n30","c":2,"ty":"Noticia","f":"2026-10-29","up":"6 nov","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radico-ley-de-rescate-economico-ante-el-congreso-para-frenar-el-deficit-fiscal/","ti":"Gobierno Nacional radicó Ley de Rescate Económico ante el Congreso para frenar el déficit fiscal","d":"La radicación del proyecto en la Cámara el 29 oct y el ajuste fiscal que buscaba el Gobierno para 2027.","agregado":"2026-12-19"},
+  {"id":"n31","c":2,"ty":"Noticia","f":"2026-12-21","t":["tramite","pn","pj","iva","consumo","patrimonio","ruge"],"s":"ley","u":"/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/","ti":"Congreso aprueba conciliación de la Ley de Rescate Económico sin impuesto al patrimonio y la deja lista para sanción presidencial","d":"Lo que quedó en el texto conciliado: tabla de renta, dependientes, impuestos a licores y cigarrillos, sobretasa, RUGE y lo que se cayó.","agregado":"2026-12-22"},
+  {"id":"n32","c":2,"ty":"Noticia","f":"2026-12-21","t":["pj","iva","ss","ruge","patrimonio"],"s":"ley","u":"/cambios-para-empresarios-ley-de-rescate-economico/","ti":"Reforma tributaria 2026 para empresarios: qué establece la Ley de Rescate","d":"Para empresas traería: fin del impuesto al patrimonio, RUGE, sobretasas de renta, menor exoneración de aportes e IVA del 19 % a celulares y computadores.","agregado":"2026-12-22"},
+  {"id":"n33","c":2,"ty":"Noticia","f":"2026-12-21","t":["pn","patrimonio"],"s":"ley","u":"/reforma-tributaria-2026-mascotas-en-el-patrimonio-quedarian-excluidas/","ti":"Reforma tributaria 2026: mascotas en el patrimonio quedarían excluidas","d":"Los animales de compañía o de apoyo emocional saldrían del patrimonio bruto de las personas naturales; los de explotación económica seguirían.","agregado":"2026-12-22"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
