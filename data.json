@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-23T05:09:00-05:00",
+ "verificado": "2026-12-24T05:10:00-05:00",
  "aviso": {
   "tono": "info",
   "titulo": "Es un proyecto de ley, no una norma vigente.",
@@ -69,6 +69,24 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-24",
+   "texto": "3 recursos agregados: el componente inflacionario tras la conciliación, la base gravable del IVA por intereses de financiación y el impuesto al carbono a plásticos, hidrógeno y asfaltos. Sin cambios en el trámite: el texto conciliado sigue pendiente de sanción presidencial.",
+   "enlaces": [
+    {
+     "texto": "Componente inflacionario: qué pasó con los CDT",
+     "url": "https://actualicese.com/componente-inflacionario-en-la-ley-de-rescate-economico/"
+    },
+    {
+     "texto": "IVA e intereses de financiación",
+     "url": "https://actualicese.com/base-gravable-del-iva-intereses-de-financiacion/"
+    },
+    {
+     "texto": "Impuesto al carbono a plásticos, hidrógeno y asfaltos",
+     "url": "https://actualicese.com/impuesto-al-carbono-plasticos-ley-de-rescate/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-23",
    "texto": "5 recursos agregados: normalización tributaria al 15 % y al 5 %, ICA y GMF como descuento en renta, procedimiento y sanciones, aportes a seguridad social y régimen simple para 2027. Sin cambios en el trámite: el texto conciliado sigue pendiente de sanción presidencial; según Actualícese, la derogatoria del componente inflacionario no quedó en ese texto.",
@@ -309,14 +327,14 @@
   }
  ],
  "recursos":[
-  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"21 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"23 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
   {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
   {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
   {"id":"r4","c":1,"ty":"Análisis","up":"22 dic","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
   {"id":"r5","c":1,"ty":"Análisis","up":"17 dic","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA del Proyecto de Ley de Rescate Económico"},
   {"id":"r6","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/devolucion-iva-por-persona-efectiva-ley-rescate-economico/","ti":"Devolución del IVA por persona: EfectIVA en el Proyecto de ley de rescate económico"},
   {"id":"r7","c":1,"ty":"Análisis","t":["ss"],"s":"ley","u":"/ley-rescate-economico-pago-seguridad-social/","ti":"Cambio en el pago de seguridad social en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"4 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-patrimonio-normalizacion-ley-rescate-economico/","ti":"¿Qué cambiaría en el impuesto al patrimonio y la normalización con la Ley de Rescate Económico?"},
+  {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"22 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-patrimonio-normalizacion-ley-rescate-economico/","ti":"¿Qué cambiaría en el impuesto al patrimonio y la normalización con la Ley de Rescate Económico?"},
   {"id":"r9","c":1,"ty":"Análisis","t":["cripto"],"s":"ley","u":"/tributacion-criptoactivos-ley-rescate-economico/","ti":"Tributación de criptoactivos en el Proyecto de Ley de Rescate Económico"},
   {"id":"r10","c":1,"ty":"Análisis","f":"2026-11-05","t":["sanciones"],"s":"ley","u":"/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/","ti":"Alivios en sanciones e intereses de la Ley de Rescate: sanciones y TMA"},
   {"id":"r11","c":1,"ty":"Análisis","f":"2026-10-31","t":["sanciones"],"s":"ley","u":"/sancion-por-no-facturar-ley-rescate-economico/","ti":"Sanción por no facturar y facturas sin requisitos en el Proyecto de Ley de Rescate Económico"},
@@ -325,7 +343,7 @@
   {"id":"r14","c":1,"ty":"Análisis","f":"2026-11-04","up":"6 nov","t":["pn"],"s":"ley","u":"/retencion-fuente-rentas-trabajo-ley-rescate-economico/","ti":"Retención en la fuente sobre rentas de trabajo: qué propone la Ley de Rescate Económico de 2026","d":"Cómo cambiaría la retención sobre rentas de trabajo si se aprueba el proyecto: umbral de 65 UVT y primer tramo del 9 %, con ejemplos.","agregado":"2026-12-13"},
   {"id":"r15","c":1,"ty":"Análisis","f":"2026-11-04","up":"10 nov","t":["iva","derogatorias"],"s":"ley","u":"/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/","ti":"Cambios en el IVA para tecnología y negocios digitales: Ley de Rescate Económico","d":"El IVA que propone el texto radicado para importaciones de bajo valor, software, nube, internet residencial, vehículos eléctricos y apuestas en línea.","agregado":"2026-12-13"},
   {"id":"r16","c":1,"ty":"Análisis","f":"2026-12-21","t":["patrimonio"],"s":"ley","u":"/tope-del-ipc-al-predial-ley-de-rescate/","ti":"Tope del IPC al predial: qué propone la Ley de Rescate","d":"El texto conciliado suspendería desde 2027 resoluciones del IGAC sobre actualización catastral y limitaría el alza anual del predial al IPC.","agregado":"2026-12-22"},
-  {"id":"r17","c":1,"ty":"Análisis","f":"2026-12-21","t":["ss","pn"],"s":"ley","u":"/retencion-seguridad-social-contratistas-reforma-tributaria/","ti":"Retención de seguridad social a contratistas en la reforma tributaria: cómo prepararse para 2027","d":"Desde el 1 de abril de 2027, el contratante descontaría de los honorarios y pagaría por PILA los aportes de sus contratistas personas naturales.","agregado":"2026-12-22"},
+  {"id":"r17","c":1,"ty":"Análisis","f":"2026-12-21","up":"23 dic","t":["ss","pn"],"s":"ley","u":"/retencion-seguridad-social-contratistas-reforma-tributaria/","ti":"Retención de seguridad social a contratistas en la reforma tributaria: cómo prepararse para 2027","d":"Desde el 1 de abril de 2027, el contratante descontaría de los honorarios y pagaría por PILA los aportes de sus contratistas personas naturales.","agregado":"2026-12-22"},
   {"id":"r18","c":1,"ty":"Análisis","f":"2026-12-22","t":["patrimonio","cripto"],"s":"ley","u":"/normalizacion-tributaria-ley-de-rescate-economico/","ti":"Normalización tributaria: 15 % general y 5 % para criptoactivos con la Ley de Rescate Económico","d":"Cómo se liquidaría el impuesto de normalización: 15 % sobre activos omitidos, 5 % para criptoactivos y plazo hasta el 30 de junio de 2027.","agregado":"2026-12-23"},
   {"id":"r19","c":1,"ty":"Análisis","f":"2026-12-22","t":["pj","pn"],"s":"ley","u":"/descuento-ica-gmf-ley-rescate-economico/","ti":"ICA y GMF podrán ser descuentos en renta con la Ley de Rescate Económico","d":"El texto aprobado permitiría descontar del impuesto de renta el 50 % del ICA y del GMF en lugar de deducirlos; incluye un ejemplo.","agregado":"2026-12-23"},
   {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022"},
@@ -364,6 +382,9 @@
   {"id":"n34","c":2,"ty":"Noticia","f":"2026-12-22","t":["sanciones","pn"],"s":"ley","u":"/cambios-procedimiento-tributario-reforma-tributaria/","ti":"Reforma tributaria 2026: cambios en procedimiento tributario, sanciones y delitos","d":"Cambios del texto conciliado en procedimiento, sanciones y delitos; la derogatoria del componente inflacionario de los rendimientos financieros no quedó.","agregado":"2026-12-23"},
   {"id":"n35","c":2,"ty":"Noticia","f":"2026-12-22","t":["ss"],"s":"ley","u":"/pagos-seguridad-social-ley-rescate-economico/","ti":"Aportes a seguridad social: cambios de la Ley de Rescate Económico","d":"Desde 2027, la exoneración del artículo 114-1 del ET se limitaría a salarios de hasta 3 SMMLV y la cotización a salud sería progresiva.","agregado":"2026-12-23"},
   {"id":"n36","c":2,"ty":"Noticia","f":"2026-12-21","up":"22 dic","t":["pj","pn"],"s":"ley","u":"/cambios-al-regimen-simple-con-la-ley-de-rescate-economico-para-2027/","ti":"Cambios al régimen simple con la Ley de Rescate Económico para 2027","d":"Desde 2027 el régimen simple tendría nuevo tope de ingresos, tarifas más altas en varias actividades, nuevas exclusiones y más control de la DIAN.","agregado":"2026-12-23"},
+  {"id":"n37","c":2,"ty":"Noticia","f":"2026-12-22","up":"23 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-en-la-ley-de-rescate-economico/","ti":"Componente inflacionario en la Ley de Rescate Económico: ¿qué pasó con los CDT?","d":"El texto conciliado no incluyó la derogatoria del componente inflacionario de los rendimientos financieros: en qué momento se cayó y quiénes conservan el beneficio.","agregado":"2026-12-24"},
+  {"id":"n38","c":2,"ty":"Noticia","f":"2026-12-22","t":["iva"],"s":"ley","u":"/base-gravable-del-iva-intereses-de-financiacion/","ti":"Reforma tributaria: cambios en la base gravable del IVA por intereses de financiación","d":"El texto aprobado sacaría de la base del IVA los intereses de ventas a crédito financiadas por el vendedor, hasta 50 UVT anuales por persona.","agregado":"2026-12-24"},
+  {"id":"n39","c":2,"ty":"Noticia","f":"2026-12-23","t":["consumo"],"s":"ley","u":"/impuesto-al-carbono-plasticos-ley-de-rescate/","ti":"Impuesto al carbono a plásticos, hidrógeno y asfaltos en la Ley de Rescate","d":"El texto aprobado por el Congreso ampliaría el impuesto al carbono a las emisiones de plásticos, hidrógeno y asfaltos, sean nacionales o importados.","agregado":"2026-12-24"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
