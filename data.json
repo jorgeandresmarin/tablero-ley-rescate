@@ -1,10 +1,10 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-24T05:10:00-05:00",
+ "verificado": "2026-12-25T05:10:00-05:00",
  "aviso": {
-  "tono": "info",
-  "titulo": "Es un proyecto de ley, no una norma vigente.",
-  "texto": "Mientras no se apruebe y sancione, siguen aplicándose las normas actuales."
+  "tono": "exito",
+  "titulo": "Ya es ley: Ley 2646 de 2026.",
+  "texto": "El presidente la sancionó el 24 dic. Rige desde su promulgación en el Diario Oficial, salvo las medidas que tienen fecha propia en 2027 y 2028."
  },
  "tramite": {
   "radicado": "PL 477/2026 Cámara · 328/2026 Senado",
@@ -41,34 +41,52 @@
    },
    {
     "t": "Sanción presidencial",
-    "f": "Pendiente",
-    "d": "Texto de 166 artículos; el presidente tiene hasta 20 días hábiles para sancionarlo",
-    "s": "now"
+    "f": "24 dic",
+    "d": "Firmada como Ley 2646 de 2026, con 166 artículos",
+    "s": "done"
    },
    {
-    "t": "Vigencia buscada",
-    "f": "1 ene 2027",
-    "d": "Regiría desde su promulgación; varias medidas tienen fechas propias en 2027 y 2028",
-    "s": "next"
+    "t": "Publicación en el Diario Oficial",
+    "f": "Por confirmar",
+    "d": "Rige desde su promulgación; varias medidas tienen fechas propias en 2027 y 2028",
+    "s": "now"
    }
   ],
   "movimiento": {
-   "titulo": "Lo que aprobó la conciliación",
+   "titulo": "Lo que firmó el presidente",
    "puntos": [
-    "Las plenarias aprobaron el informe de conciliación en la madrugada del 21 dic: la Cámara con 111 votos contra 42 y el Senado con 55 contra 36.",
-    "En patrimonio se acogió el texto del Senado: se cae el impuesto a la riqueza que había revivido la Cámara y se mantiene la eliminación del impuesto al patrimonio.",
-    "El IVA del 19 % a licores aplicaría desde el 1 de mayo de 2027, y el impuesto a los cigarrillos quedaría en $9.500 por cajetilla de 20.",
-    "Se mantienen las facultades extraordinarias por seis meses para que el Gobierno suprima o fusione entidades del Estado como parte del recorte del gasto.",
-    "El texto conciliado tiene 166 artículos y pasa a sanción presidencial; regiría desde su promulgación, salvo las medidas que fijan una fecha propia."
+    "El presidente Abelardo de la Espriella sancionó la ley el 24 dic; El Tiempo y Pulzo informan que quedó como Ley 2646 de 2026, con 166 artículos.",
+    "Rige desde su promulgación en el Diario Oficial, salvo las medidas con fecha propia; el impuesto al patrimonio se deroga desde 2027 y 2026 es su último año gravable.",
+    "El tope de ingresos brutos para declarar renta baja de 1.400 a 1.040 UVT; los alivios en sanciones e intereses con la DIAN van hasta el 30 jun 2027.",
+    "Los licores pagarán IVA del 5 % durante los primeros cuatro meses de 2027 y la tarifa general del 19 % desde el 1 may 2027.",
+    "El Gobierno queda con facultades extraordinarias por seis meses para suprimir, fusionar o escindir entidades nacionales, sin poder crear impuestos."
    ],
-   "nota": "Nada de esto es ley todavía: falta la sanción presidencial. Las votaciones las reportan El Tiempo y El Heraldo; el detalle del texto conciliado viene de Actualícese. Aún no hay fecha oficial de sanción.",
+   "nota": "La sanción la reportan El Tiempo, La República, Semana y El Heraldo; el número de la ley lo dan El Tiempo y Pulzo. Aún no vemos el número del Diario Oficial ni una fuente oficial con el texto sancionado.",
    "enlace": {
-    "texto": "Lee lo que aprobó la conciliación",
-    "url": "https://actualicese.com/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/"
+    "texto": "Lee la nota de El Tiempo sobre la sanción",
+    "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
    }
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-25",
+   "texto": "Ya es ley: el presidente sancionó la Ley de Rescate Económico el 24 dic; El Tiempo y Pulzo informan que quedó como Ley 2646 de 2026. Rige desde su promulgación en el Diario Oficial, que aún no vemos publicada. 2 recursos agregados sobre el pago diferido del IVA para microempresas y el IVA de compras al exterior de hasta USD 200.",
+   "enlaces": [
+    {
+     "texto": "El Tiempo: el presidente sancionó la ley",
+     "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    },
+    {
+     "texto": "Pago diferido del IVA para microempresas",
+     "url": "https://actualicese.com/pago-diferido-iva-microempresas-reforma-tributaria-2026/"
+    },
+    {
+     "texto": "IVA en compras al exterior de hasta USD 200",
+     "url": "https://actualicese.com/iva-compras-shein-temu-amazon-reforma-tributaria-2026/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-24",
    "texto": "3 recursos agregados: el componente inflacionario tras la conciliación, la base gravable del IVA por intereses de financiación y el impuesto al carbono a plásticos, hidrógeno y asfaltos. Sin cambios en el trámite: el texto conciliado sigue pendiente de sanción presidencial.",
@@ -373,7 +391,7 @@
   {"id":"n25","c":2,"ty":"Noticia","f":"2026-12-18","t":["tramite","iva","consumo","ss","pj"],"s":"ley","u":"/senado-aprueba-la-ley-de-rescate-economico-con-alzas-en-licores-cigarrillos-salud-y-renta/","ti":"Senado aprueba la Ley de rescate económico con alzas en licores, cigarrillos, salud y renta","d":"Lo que aprobó la plenaria del Senado: IVA del 19 % a licores, impuestos a cerveza y cigarrillos, aportes a salud y sobretasa de renta.","agregado":"2026-12-19"},
   {"id":"n26","c":2,"ty":"Noticia","f":"2026-12-17","t":["tramite","consumo","ss"],"s":"ley","u":"/ley-de-rescate-economico-congreso-hunde-cambios-al-soat-combustibles-y-cajas-de-compensacion/","ti":"Ley de rescate económico: Congreso hunde cambios al SOAT, combustibles y cajas de compensación","d":"Los primeros artículos que se cayeron en las plenarias: SOAT, precios de combustibles y cajas de compensación, y cómo baja la meta de recaudo.","agregado":"2026-12-19"},
   {"id":"n27","c":2,"ty":"Noticia","f":"2026-12-18","t":["iva"],"s":"ley","u":"/iva-del-5-para-la-nube-y-el-software-desde-2028/","ti":"Reforma Tributaria: IVA del 5 % para la nube y el software desde 2028","d":"El artículo 148 del texto del Senado pasaría la nube, el hosting y cierto software de excluidos a IVA del 5 % desde 2028.","agregado":"2026-12-19"},
-  {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-asalariados/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores asalariados en 2027?","d":"Qué cambiaría para asalariados con el texto aprobado en primer debate: tabla de renta, dependientes y aportes a salud, con un caso práctico.","agregado":"2026-12-19"},
+  {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","up":"22 dic","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-asalariados/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores asalariados en 2027?","d":"Qué cambiaría para asalariados con el texto aprobado en primer debate: tabla de renta, dependientes y aportes a salud, con un caso práctico.","agregado":"2026-12-19"},
   {"id":"n29","c":2,"ty":"Noticia","f":"2026-12-16","t":["tramite"],"s":"ley","u":"/gobierno-convoca-a-sesiones-extras-hasta-el-21-de-diciembre-para-tramitar-ley-de-rescate-economico/","ti":"Gobierno convoca a sesiones extras hasta el 21 de diciembre para tramitar Ley de rescate económico","d":"El Decreto 1948 de 2026 convocó sesiones extraordinarias del 17 al 21 dic para terminar el segundo debate del proyecto.","agregado":"2026-12-19"},
   {"id":"n30","c":2,"ty":"Noticia","f":"2026-10-29","up":"6 nov","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radico-ley-de-rescate-economico-ante-el-congreso-para-frenar-el-deficit-fiscal/","ti":"Gobierno Nacional radicó Ley de Rescate Económico ante el Congreso para frenar el déficit fiscal","d":"La radicación del proyecto en la Cámara el 29 oct y el ajuste fiscal que buscaba el Gobierno para 2027.","agregado":"2026-12-19"},
   {"id":"n31","c":2,"ty":"Noticia","f":"2026-12-21","t":["tramite","pn","pj","iva","consumo","patrimonio","ruge"],"s":"ley","u":"/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/","ti":"Congreso aprueba conciliación de la Ley de Rescate Económico sin impuesto al patrimonio y la deja lista para sanción presidencial","d":"Lo que quedó en el texto conciliado: tabla de renta, dependientes, impuestos a licores y cigarrillos, sobretasa, RUGE y lo que se cayó.","agregado":"2026-12-22"},
@@ -385,6 +403,8 @@
   {"id":"n37","c":2,"ty":"Noticia","f":"2026-12-22","up":"23 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-en-la-ley-de-rescate-economico/","ti":"Componente inflacionario en la Ley de Rescate Económico: ¿qué pasó con los CDT?","d":"El texto conciliado no incluyó la derogatoria del componente inflacionario de los rendimientos financieros: en qué momento se cayó y quiénes conservan el beneficio.","agregado":"2026-12-24"},
   {"id":"n38","c":2,"ty":"Noticia","f":"2026-12-22","t":["iva"],"s":"ley","u":"/base-gravable-del-iva-intereses-de-financiacion/","ti":"Reforma tributaria: cambios en la base gravable del IVA por intereses de financiación","d":"El texto aprobado sacaría de la base del IVA los intereses de ventas a crédito financiadas por el vendedor, hasta 50 UVT anuales por persona.","agregado":"2026-12-24"},
   {"id":"n39","c":2,"ty":"Noticia","f":"2026-12-23","t":["consumo"],"s":"ley","u":"/impuesto-al-carbono-plasticos-ley-de-rescate/","ti":"Impuesto al carbono a plásticos, hidrógeno y asfaltos en la Ley de Rescate","d":"El texto aprobado por el Congreso ampliaría el impuesto al carbono a las emisiones de plásticos, hidrógeno y asfaltos, sean nacionales o importados.","agregado":"2026-12-24"},
+  {"id":"n40","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/pago-diferido-iva-microempresas-reforma-tributaria-2026/","ti":"Pago diferido del IVA para microempresas según la reforma tributaria 2026","d":"El artículo 142 permite aplazar el pago del IVA en ventas a crédito de microempresas, aunque el impuesto se causa con la factura.","agregado":"2026-12-25"},
+  {"id":"n41","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/iva-compras-shein-temu-amazon-reforma-tributaria-2026/","ti":"IVA en compras de Shein, Temu y Amazon de hasta USD 200 con la reforma tributaria 2026","d":"Qué cambia en el IVA de las compras al exterior de hasta USD 200, desde cuándo aplica y qué pasa con los pedidos en camino.","agregado":"2026-12-25"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
