@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-25T05:10:00-05:00",
+ "verificado": "2026-12-26T05:10:00-05:00",
  "aviso": {
   "tono": "exito",
   "titulo": "Ya es ley: Ley 2646 de 2026.",
@@ -55,20 +55,38 @@
   "movimiento": {
    "titulo": "Lo que firmó el presidente",
    "puntos": [
-    "El presidente Abelardo de la Espriella sancionó la ley el 24 dic; El Tiempo y Pulzo informan que quedó como Ley 2646 de 2026, con 166 artículos.",
+    "El presidente Abelardo de la Espriella sancionó la ley el 24 dic como Ley 2646 de 2026; Actualícese enlaza el texto firmado y la prensa reporta 166 artículos.",
     "Rige desde su promulgación en el Diario Oficial, salvo las medidas con fecha propia; el impuesto al patrimonio se deroga desde 2027 y 2026 es su último año gravable.",
     "El tope de ingresos brutos para declarar renta baja de 1.400 a 1.040 UVT; los alivios en sanciones e intereses con la DIAN van hasta el 30 jun 2027.",
     "Los licores pagarán IVA del 5 % durante los primeros cuatro meses de 2027 y la tarifa general del 19 % desde el 1 may 2027.",
     "El Gobierno queda con facultades extraordinarias por seis meses para suprimir, fusionar o escindir entidades nacionales, sin poder crear impuestos."
    ],
-   "nota": "La sanción la reportan El Tiempo, La República, Semana y El Heraldo; el número de la ley lo dan El Tiempo y Pulzo. Aún no vemos el número del Diario Oficial ni una fuente oficial con el texto sancionado.",
+   "nota": "Actualícese confirma la sanción y el número de la ley, y enlaza el texto firmado que publicó Presidencia; Portafolio y Canal Trece reportan 166 artículos. Aún no vemos el número del Diario Oficial.",
    "enlace": {
-    "texto": "Lee la nota de El Tiempo sobre la sanción",
-    "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863"
+    "texto": "Lee la nota de Actualícese sobre la sanción",
+    "url": "https://actualicese.com/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/"
    }
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-26",
+   "texto": "1 recurso agregado: la nota de Actualícese sobre la sanción de la Ley 2646 de 2026, que enlaza el texto firmado publicado por Presidencia. Sin cambios en el trámite: aún no vemos la publicación en el Diario Oficial, desde la que rige la ley, salvo las medidas con fecha propia.",
+   "enlaces": [
+    {
+     "texto": "Actualícese: el presidente sancionó la Ley 2646 de 2026",
+     "url": "https://actualicese.com/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/"
+    },
+    {
+     "texto": "Portafolio: 166 artículos y vigencia desde la promulgación",
+     "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012"
+    },
+    {
+     "texto": "Canal Trece: desde cuándo rige la ley",
+     "url": "https://canaltrece.com.co/noticias/cuando-empieza-a-regir-una-ley/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-25",
    "texto": "Ya es ley: el presidente sancionó la Ley de Rescate Económico el 24 dic; El Tiempo y Pulzo informan que quedó como Ley 2646 de 2026. Rige desde su promulgación en el Diario Oficial, que aún no vemos publicada. 2 recursos agregados sobre el pago diferido del IVA para microempresas y el IVA de compras al exterior de hasta USD 200.",
@@ -405,6 +423,7 @@
   {"id":"n39","c":2,"ty":"Noticia","f":"2026-12-23","t":["consumo"],"s":"ley","u":"/impuesto-al-carbono-plasticos-ley-de-rescate/","ti":"Impuesto al carbono a plásticos, hidrógeno y asfaltos en la Ley de Rescate","d":"El texto aprobado por el Congreso ampliaría el impuesto al carbono a las emisiones de plásticos, hidrógeno y asfaltos, sean nacionales o importados.","agregado":"2026-12-24"},
   {"id":"n40","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/pago-diferido-iva-microempresas-reforma-tributaria-2026/","ti":"Pago diferido del IVA para microempresas según la reforma tributaria 2026","d":"El artículo 142 permite aplazar el pago del IVA en ventas a crédito de microempresas, aunque el impuesto se causa con la factura.","agregado":"2026-12-25"},
   {"id":"n41","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/iva-compras-shein-temu-amazon-reforma-tributaria-2026/","ti":"IVA en compras de Shein, Temu y Amazon de hasta USD 200 con la reforma tributaria 2026","d":"Qué cambia en el IVA de las compras al exterior de hasta USD 200, desde cuándo aplica y qué pasa con los pedidos en camino.","agregado":"2026-12-25"},
+  {"id":"n42","c":2,"ty":"Noticia","f":"2026-12-25","t":["tramite","patrimonio","ss","sanciones"],"s":"ley","u":"/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/","ti":"Presidente Abelardo De La Espriella sancionó la Ley 2646 de 2026: la reforma tributaria y de ajuste fiscal","d":"Resume la sanción del 24 dic: recortes de gasto, aportes a salud, fin del impuesto al patrimonio desde 2027 y alivios con la DIAN.","agregado":"2026-12-26"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
