@@ -1,16 +1,16 @@
 {
- "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. El seguimiento diario terminó el 27 dic 2026, con la ley ya sancionada como Ley 2646 de 2026: el campo «cierre» marca el tablero como texto definitivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-27T08:14:00-05:00",
+ "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días). e (opcional): «ley» = ya refleja el texto final, «antes» = publicado antes; si falta, se deduce de la fecha más reciente entre f y up (desde el 21 dic 2026 = texto final). El seguimiento diario terminó el 27 dic 2026, con la ley ya sancionada como Ley 2646 de 2026: el campo «cierre» marca el tablero como texto definitivo.",
+ "verificado": "2026-12-27T08:19:00-05:00",
  "cierre": {
   "fecha": "2026-12-27",
   "ley": "Ley 2646 de 2026",
   "sancion": "24 dic 2026",
-  "texto": "El seguimiento del trámite terminó con la sanción. El tablero queda con el texto definitivo de la ley."
+  "texto": "El seguimiento del trámite terminó con la sanción."
  },
  "aviso": {
   "tono": "exito",
   "titulo": "Ya es ley: Ley 2646 de 2026.",
-  "texto": "El presidente la sancionó el 24 dic. Rige desde su promulgación (artículo 166), salvo las medidas que tienen fecha propia en 2027 y 2028."
+  "texto": "El presidente la sancionó el 24 de diciembre. Rige desde su promulgación en el Diario Oficial, salvo las medidas con fecha propia."
  },
  "tramite": {
   "radicado": "Ley 2646 de 2026 · PL 477/2026 Cámara · 328/2026 Senado",
@@ -67,7 +67,7 @@
     "Los licores pagarán IVA del 5 % durante los primeros cuatro meses de 2027 y la tarifa general del 19 % desde el 1 may 2027.",
     "El Gobierno queda con facultades extraordinarias por seis meses para suprimir, fusionar o escindir entidades nacionales, sin poder crear impuestos."
    ],
-   "nota": "Actualícese confirma la sanción y el número de la ley, y enlaza el texto firmado que publicó Presidencia. La prensa reporta 166 artículos.",
+   "nota": "Actualícese confirma la sanción y el número de la ley, y enlaza el texto firmado que publicó Presidencia; Portafolio y Canal Trece reportan 166 artículos.",
    "enlace": {
     "texto": "Lee la nota de Actualícese sobre la sanción",
     "url": "https://actualicese.com/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/"
@@ -378,62 +378,757 @@
    "texto": "Primera versión del tablero: 32 recursos sobre la Ley de Rescate y 8 complementarios. El trámite espera la ponencia para las plenarias."
   }
  ],
+ "guia": {
+  "_leeme": "Contenido editorial de la vista «Por tema» y «Por fecha». f = fecha desde la que aplica (AAAA-MM-DD o «promulgacion»); k «hasta» = fecha límite; p = sinónimos para el buscador; a = artículo de la Ley 2646 salvo que diga ET; e = efecto (sube, baja, regla, no); g = [antes, ahora, unidad]; n = cifra grande; i = icono; c = nombre corto; q = bloque del cuadrante (p personas, e empresas, c compras y consumo, d DIAN y normas); main = recurso recomendado; rel = relacionados en orden. Los recursos con el tema en su campo t entran solos.",
+  "revisado": "2026-12-26",
+  "temas": [
+   {
+    "id": "pn",
+    "n": "Renta de personas naturales",
+    "lead": "Más personas pagan y declaran renta, y bajan los topes de los beneficios.",
+    "main": "r2",
+    "rel": [
+     "n28",
+     "n24",
+     "r3",
+     "r14"
+    ],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "Retención sobre rentas de trabajo",
+      "x": "La retención empieza en 65 UVT mensuales gravables (antes, 95) con una tarifa del 9 %. Aplica a los pagos posteriores a la promulgación.",
+      "a": "Art. 53",
+      "p": "retención en la fuente salario 383",
+      "e": "sube",
+      "i": "file",
+      "g": [
+       95,
+       65,
+       "UVT al mes"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Tabla del impuesto",
+      "x": "Se paga desde 720 UVT de renta líquida gravable (antes, 1.090), con un nuevo tramo del 9 %. A los tramos siguientes se les suman 33 UVT.",
+      "a": "Art. 48",
+      "p": "tarifas 241",
+      "e": "sube",
+      "i": "user",
+      "g": [
+       1090,
+       720,
+       "UVT"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Renta exenta laboral",
+      "x": "El 25 % exento se limita a 630 UVT al año (antes, 790) y el tope general de deducciones y rentas exentas baja a 1.180 UVT (antes, 1.340).",
+      "a": "Arts. 47 y 51",
+      "e": "sube",
+      "i": "file",
+      "g": [
+       790,
+       630,
+       "UVT al año"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Dependientes",
+      "x": "La deducción adicional baja de 72 a 40 UVT por dependiente, hasta cuatro.",
+      "a": "Art. 52",
+      "p": "hijos",
+      "e": "sube",
+      "i": "users",
+      "g": [
+       72,
+       40,
+       "UVT cada uno"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Obligados a declarar",
+      "x": "El tope de ingresos brutos baja de 1.400 a 1.040 UVT. Cuenta para los ingresos de 2027, que se declaran en 2028.",
+      "a": "Art. 592 del ET",
+      "e": "sube",
+      "i": "file",
+      "g": [
+       1400,
+       1040,
+       "UVT"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Dividendos",
+      "x": "Vuelven a tener tarifa propia: 10 % sobre lo que supere 300 UVT al año.",
+      "a": "Arts. 49 y 50",
+      "e": "regla",
+      "i": "coins",
+      "n": "10 %"
+     }
+    ],
+    "c": "Renta de personas",
+    "i": "user",
+    "q": "p"
+   },
+   {
+    "id": "pj",
+    "n": "Renta de empresas",
+    "lead": "La tarifa general sigue en 35 %. El cambio está en la sobretasa y en los descuentos.",
+    "main": "r4",
+    "rel": [
+     "n32",
+     "r19",
+     "r12"
+    ],
+    "cambios": [
+     {
+      "f": "2027-01-01",
+      "b": "Sobretasa de renta",
+      "x": "Cinco puntos más entre 2027 y 2030 para rentas líquidas gravables de 38.000 UVT o más, con anticipo del 100 %.",
+      "a": "Art. 70",
+      "e": "sube",
+      "i": "building",
+      "g": [
+       35,
+       40,
+       "%"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "ICA y 4 × 1.000",
+      "x": "Puedes tomar el 50 % como descuento del impuesto en lugar de deducirlo.",
+      "a": "Art. 69",
+      "p": "GMF 4x1000 descuento tributario",
+      "e": "baja",
+      "i": "coins",
+      "n": "50 %"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Tasa mínima de tributación",
+      "x": "Queda solo para grupos multinacionales con ingresos consolidados de 750 millones de euros o más.",
+      "a": "Art. 70",
+      "e": "baja",
+      "i": "globe",
+      "n": "€750 M"
+     }
+    ],
+    "c": "Renta de empresas",
+    "i": "building",
+    "q": "e"
+   },
+   {
+    "id": "simple",
+    "n": "Régimen simple",
+    "lead": "Caben contribuyentes más grandes, pero suben las tarifas de varias actividades.",
+    "main": "n36",
+    "rel": [
+     "n21"
+    ],
+    "kw": "r[eé]gimen simple|\\bRST\\b",
+    "cambios": [
+     {
+      "f": "2027-01-01",
+      "b": "Tope de ingresos",
+      "x": "Pasa de 100.000 a menos de 130.000 UVT.",
+      "a": "Art. 905 del ET",
+      "e": "baja",
+      "i": "store",
+      "g": [
+       100000,
+       130000,
+       "UVT"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Tarifas",
+      "x": "Suben para comercio, industria, comidas y bebidas, y transporte.",
+      "a": "Arts. 71 a 79",
+      "p": "actividades",
+      "e": "sube",
+      "i": "receipt",
+      "n": "Suben"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Control de la DIAN",
+      "x": "La DIAN puede inscribir contribuyentes de oficio y hay nuevas exclusiones.",
+      "a": "Arts. 71 a 79",
+      "e": "regla",
+      "i": "shield",
+      "n": "De oficio"
+     }
+    ],
+    "c": "Régimen simple",
+    "i": "store",
+    "q": "e"
+   },
+   {
+    "id": "iva",
+    "n": "IVA",
+    "lead": "No cambia la tarifa general. Cambian bienes y servicios puntuales, en tres fechas distintas.",
+    "main": "r1",
+    "rel": [
+     "n41",
+     "n40",
+     "r20",
+     "n38"
+    ],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "Pago diferido para microempresas",
+      "x": "Pueden aplazar el pago del IVA de sus ventas a crédito, máximo un periodo adicional.",
+      "a": "Art. 142",
+      "e": "baja",
+      "i": "clock",
+      "n": "+1 periodo"
+     },
+     {
+      "f": "promulgacion",
+      "b": "Piloto IVA Cero",
+      "x": "Hogares vulnerables de los municipios elegidos no pagarán IVA hasta 3 UVT al mes, durante 12 meses. El Gobierno tiene 18 meses para activarlo.",
+      "a": "Art. 35",
+      "e": "baja",
+      "i": "cart",
+      "n": "3 UVT al mes"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Celulares, tabletas y computadores",
+      "x": "Pagan IVA sin importar su valor. Antes estaban excluidos los de menor precio.",
+      "a": "Art. 166",
+      "e": "sube",
+      "i": "phone",
+      "n": "19 %"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Compras en el exterior de hasta USD 200",
+      "x": "Pierden la exclusión y pagan el 19 %. Las plataformas pueden retener el impuesto.",
+      "a": "Arts. 122 y 166",
+      "p": "Shein Temu Amazon importaciones postal",
+      "e": "sube",
+      "i": "box",
+      "n": "19 %"
+     },
+     {
+      "f": "2027-05-01",
+      "b": "Licores, vinos y aperitivos",
+      "x": "Pasan del 5 % al 19 %.",
+      "a": "Art. 30",
+      "p": "alcohol trago ron",
+      "e": "sube",
+      "i": "wine",
+      "g": [
+       5,
+       19,
+       "%"
+      ]
+     },
+     {
+      "f": "2028-01-01",
+      "b": "Nube, hosting y licencias de software para contenidos digitales",
+      "x": "Dejan de estar excluidos y pagan el 5 %.",
+      "a": "Art. 42",
+      "p": "cloud SaaS páginas web",
+      "e": "sube",
+      "i": "cloud",
+      "n": "5 %"
+     },
+     {
+      "f": "2028-01-01",
+      "b": "Vehículos eléctricos e híbridos",
+      "x": "Salen de la tarifa del 5 %. Solo en 2028, los eléctricos de hasta 1.440 UVT la conservan.",
+      "a": "Arts. 40 y 166",
+      "p": "carros",
+      "e": "sube",
+      "i": "car",
+      "g": [
+       5,
+       19,
+       "%"
+      ]
+     },
+     {
+      "f": "2029-01-01",
+      "b": "Paneles solares, inversores y controladores",
+      "x": "Dejan de ser exentos.",
+      "a": "Art. 166",
+      "e": "sube",
+      "i": "sun",
+      "n": "19 %"
+     }
+    ],
+    "c": "IVA",
+    "i": "receipt",
+    "q": "c"
+   },
+   {
+    "id": "ss",
+    "n": "Nómina y seguridad social",
+    "lead": "Sube el costo de los salarios de más de 3 mínimos y cambia el pago de los contratistas.",
+    "main": "r7",
+    "rel": [
+     "r17",
+     "n28"
+    ],
+    "cambios": [
+     {
+      "f": "2027-01-01",
+      "b": "Exoneración de aportes",
+      "x": "Cubre solo hasta 3 SMLMV por trabajador. Sobre el exceso se paga el 23 %: salud 15 %, ICBF 5 % y SENA 3 %.",
+      "a": "Art. 23",
+      "p": "114-1 parafiscales nómina",
+      "e": "sube",
+      "i": "users",
+      "g": [
+       10,
+       3,
+       "SMLMV"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Cotización a salud",
+      "x": "Es progresiva: del 4 % al 6,5 % para dependientes y del 12,5 % al 14 % para independientes. Hasta 3 SMLMV, el trabajador sigue en 4 %.",
+      "a": "Art. 25",
+      "p": "empleado asalariado independiente IBC",
+      "e": "sube",
+      "i": "heart",
+      "n": "Hasta 6,5 %"
+     },
+     {
+      "f": "2027-04-01",
+      "b": "Aportes de contratistas",
+      "x": "El contratante obligado a llevar contabilidad descuenta y paga por PILA los aportes de sus contratistas personas naturales, y responde por el total.",
+      "a": "Art. 161",
+      "p": "retención honorarios prestación de servicios PILA",
+      "e": "regla",
+      "i": "file",
+      "n": "Por PILA"
+     }
+    ],
+    "c": "Nómina y aportes",
+    "i": "heart",
+    "q": "e"
+   },
+   {
+    "id": "patrimonio",
+    "n": "Patrimonio y normalización",
+    "lead": "Se acaba el impuesto al patrimonio y se abre una ventana para declarar lo omitido.",
+    "main": "r8",
+    "rel": [
+     "r18",
+     "r16",
+     "n33"
+    ],
+    "cambios": [
+     {
+      "f": "2027-01-01",
+      "b": "Impuesto al patrimonio",
+      "x": "Queda derogado. Las obligaciones causadas antes de esta fecha siguen vigentes.",
+      "a": "Art. 166",
+      "p": "riqueza",
+      "e": "baja",
+      "i": "home",
+      "n": "Se acaba"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Predial",
+      "x": "El alza anual no puede superar el IPC en los predios con avalúo ajustado por rezago catastral.",
+      "a": "Art. 154",
+      "e": "baja",
+      "i": "home",
+      "n": "Tope: IPC"
+     },
+     {
+      "f": "2027-06-30",
+      "b": "Normalización tributaria",
+      "x": "Impuesto del 15 % sobre activos omitidos o pasivos inexistentes al 1 de enero de 2027.",
+      "a": "Art. 91",
+      "k": "hasta",
+      "e": "regla",
+      "i": "coins",
+      "n": "15 %"
+     }
+    ],
+    "c": "Patrimonio",
+    "i": "home",
+    "q": "p"
+   },
+   {
+    "id": "cripto",
+    "n": "Criptoactivos",
+    "lead": "No hay un impuesto nuevo. Hay reglas propias sobre fuente, costo fiscal y valor patrimonial.",
+    "main": "r9",
+    "rel": [
+     "r18"
+    ],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "Reglas en el Estatuto",
+      "x": "Las utilidades siguen gravadas con renta. Mover criptoactivos entre billeteras propias no es una venta.",
+      "a": "Art. 114",
+      "e": "regla",
+      "i": "btc",
+      "n": "Art. 21-2 ET"
+     },
+     {
+      "f": "2027-06-30",
+      "b": "Normalización al 5 %",
+      "x": "Aplica a criptoactivos omitidos, sobre su valor de mercado al 1 de enero de 2027.",
+      "a": "Art. 92",
+      "k": "hasta",
+      "e": "regla",
+      "i": "btc",
+      "n": "5 %"
+     }
+    ],
+    "c": "Criptoactivos",
+    "i": "btc",
+    "q": "p"
+   },
+   {
+    "id": "sanciones",
+    "n": "Sanciones, alivios y facturación",
+    "lead": "Ponerse al día cuesta menos hasta junio. No facturar se paga con multa.",
+    "main": "r10",
+    "rel": [
+     "r11",
+     "n34"
+    ],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "No expedir factura",
+      "x": "Se elimina la clausura por esta causa y se impone una multa de al menos el 5 % de los ingresos netos del mes anterior.",
+      "a": "Art. 129",
+      "p": "facturar facturación clausura cierre",
+      "e": "regla",
+      "i": "receipt",
+      "n": "Multa del 5 %"
+     },
+     {
+      "f": "promulgacion",
+      "b": "Factura sin requisitos",
+      "x": "La sanción sube del 1 % al 5 % de las operaciones, con tope de 3.500 UVT.",
+      "a": "Art. 128",
+      "p": "facturación",
+      "e": "sube",
+      "i": "receipt",
+      "g": [
+       1,
+       5,
+       "%"
+      ]
+     },
+     {
+      "f": "promulgacion",
+      "b": "Omisión del agente retenedor",
+      "x": "La acción penal procede solo desde 159 UVT por conducta.",
+      "a": "Art. 144",
+      "e": "baja",
+      "i": "shield",
+      "n": "159 UVT"
+     },
+     {
+      "f": "2027-06-30",
+      "b": "Alivios con la DIAN",
+      "x": "Pagas el 100 % del impuesto, el 5 % de las sanciones e intereses al 5 % anual. Para obligaciones vencidas hasta el 30 de septiembre de 2026.",
+      "a": "Arts. 145 a 150",
+      "k": "hasta",
+      "p": "mora deudas intereses conciliación terminación mutuo acuerdo",
+      "e": "baja",
+      "i": "shield",
+      "n": "5 %"
+     }
+    ],
+    "c": "Sanciones y alivios",
+    "i": "shield",
+    "q": "d"
+   },
+   {
+    "id": "consumo",
+    "n": "Impuestos al consumo y carbono",
+    "lead": "Suben vehículos, bebidas azucaradas, cerveza y cigarrillos, de forma escalonada en 2027.",
+    "main": "n10",
+    "rel": [
+     "n18",
+     "n39"
+    ],
+    "cambios": [
+     {
+      "f": "2027-01-01",
+      "b": "Vehículos",
+      "x": "Las tarifas pasan del 8 % al 10 % (valor FOB menor de USD 30.000) y del 16 % al 18 % (desde ese valor).",
+      "a": "Arts. 62 a 64",
+      "p": "carros motos",
+      "e": "sube",
+      "i": "car",
+      "g": [
+       8,
+       10,
+       "%"
+      ]
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Bebidas azucaradas",
+      "x": "$43 o $72 por cada 100 ml según el azúcar añadido. Desde 2028, $45 o $76.",
+      "a": "Art. 61",
+      "p": "gaseosas ultraprocesados",
+      "e": "sube",
+      "i": "cup",
+      "n": "$43 o $72"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Carbono",
+      "x": "0,75 UVT por tonelada en 2027, 0,85 en 2028 y 1,10 desde 2029.",
+      "a": "Arts. 56 a 58",
+      "e": "sube",
+      "i": "leaf",
+      "n": "0,75 UVT"
+     },
+     {
+      "f": "2027-05-01",
+      "b": "Cerveza",
+      "x": "Se suman $40 por grado de alcohol por cada 330 cc a la tarifa del 48 %. Las cervecerías independientes no pagan ese adicional.",
+      "a": "Arts. 32 a 34",
+      "e": "sube",
+      "i": "beer",
+      "n": "+ $40"
+     },
+     {
+      "f": "2027-07-01",
+      "b": "Cigarrillos",
+      "x": "$9.500 por cajetilla de 20.",
+      "a": "Art. 31",
+      "p": "tabaco vapeadores",
+      "e": "sube",
+      "i": "smoke",
+      "n": "$9.500"
+     },
+     {
+      "f": "2027-07-01",
+      "b": "Alojamiento turístico por plataformas",
+      "x": "Impuesto al consumo del 16 % cuando el anfitrión es persona natural no responsable de IVA.",
+      "p": "Airbnb Booking INCAT turismo",
+      "e": "sube",
+      "i": "bed",
+      "n": "16 %"
+     }
+    ],
+    "c": "Consumo y carbono",
+    "i": "cart",
+    "q": "c"
+   },
+   {
+    "id": "ruge",
+    "n": "RUGE para grandes inversiones",
+    "lead": "Un régimen de renta reducida y estabilidad por 16 años para inversiones nuevas.",
+    "main": "r12",
+    "rel": [
+     "n32"
+    ],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "Tarifa de renta",
+      "x": "20 % para proyectos que inicien en 2027 o 2028, y 26 % desde 2029, sin sobretasas.",
+      "a": "Art. 90",
+      "e": "baja",
+      "i": "factory",
+      "n": "20 %"
+     },
+     {
+      "f": "promulgacion",
+      "b": "Inversión mínima",
+      "x": "Desde 2.580.000 UVT según el sector. El umbral baja a la mitad para certificados expedidos en 2027.",
+      "a": "Art. 90",
+      "e": "regla",
+      "i": "factory",
+      "n": "2.580.000 UVT"
+     }
+    ],
+    "c": "RUGE",
+    "i": "factory",
+    "q": "e"
+   },
+   {
+    "id": "derogatorias",
+    "n": "Derogatorias",
+    "lead": "El artículo 166 elimina normas en cuatro momentos: con la promulgación y al empezar 2027, 2028 y 2029.",
+    "main": "r13",
+    "rel": [],
+    "cambios": [
+     {
+      "f": "promulgacion",
+      "b": "Plásticos de un solo uso",
+      "x": "Se elimina el impuesto nacional y su sanción por no declarar.",
+      "a": "Art. 166",
+      "e": "baja",
+      "i": "trash",
+      "n": "Se elimina"
+     },
+     {
+      "f": "2027-01-01",
+      "b": "Descuento por dividendos",
+      "x": "Desaparece para personas naturales residentes, porque los dividendos vuelven a tener tarifa propia.",
+      "a": "Art. 166",
+      "e": "sube",
+      "i": "trash",
+      "n": "Se elimina"
+     }
+    ],
+    "c": "Derogatorias",
+    "i": "trash",
+    "q": "d"
+   },
+   {
+    "id": "noquedo",
+    "n": "Lo que no quedó en la ley",
+    "lead": "Se discutió durante el trámite, pero no hace parte de la Ley 2646.",
+    "main": "n31",
+    "rel": [
+     "n37",
+     "n26"
+    ],
+    "no": 1,
+    "cambios": [
+     {
+      "f": "",
+      "b": "Impuesto del 3 % a las remesas",
+      "x": "Se cayó en primer debate.",
+      "e": "no",
+      "i": "globe",
+      "n": "3 %"
+     },
+     {
+      "f": "",
+      "b": "Más impuesto a los CDT",
+      "x": "El componente inflacionario de los rendimientos financieros sigue igual.",
+      "p": "CDT ahorro intereses",
+      "e": "no",
+      "i": "coins",
+      "n": "CDT"
+     },
+     {
+      "f": "",
+      "b": "IVA a la canasta familiar",
+      "x": "Salió antes del primer debate.",
+      "e": "no",
+      "i": "cart",
+      "n": "Canasta"
+     },
+     {
+      "f": "",
+      "b": "Devolución EfectIVA",
+      "x": "La ley creó en su lugar el piloto IVA Cero.",
+      "e": "no",
+      "i": "receipt",
+      "n": "EfectIVA"
+     },
+     {
+      "f": "",
+      "b": "Rebaja de la tarifa general de renta de empresas",
+      "x": "El proyecto la bajaba hasta el 31 %. Sigue en 35 %.",
+      "p": "sociedades",
+      "e": "no",
+      "i": "building",
+      "n": "31 %"
+     },
+     {
+      "f": "",
+      "b": "Nuevo impuesto a la riqueza",
+      "x": "La Cámara lo revivió y la conciliación lo eliminó.",
+      "e": "no",
+      "i": "home",
+      "n": "Riqueza"
+     },
+     {
+      "f": "",
+      "b": "Cambios al SOAT y a los subsidios de combustibles",
+      "x": "Se eliminaron en las plenarias.",
+      "e": "no",
+      "i": "car",
+      "n": "SOAT"
+     }
+    ],
+    "c": "Lo que no quedó",
+    "i": "no",
+    "q": "d"
+   }
+  ]
+ },
  "recursos":[
-  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"23 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
-  {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Análisis de la nueva tabla de renta del Proyecto de Ley de Rescate Económico"},
-  {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Reducción de la renta exenta laboral en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r4","c":1,"ty":"Análisis","up":"22 dic","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r5","c":1,"ty":"Análisis","up":"17 dic","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA del Proyecto de Ley de Rescate Económico"},
-  {"id":"r6","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/devolucion-iva-por-persona-efectiva-ley-rescate-economico/","ti":"Devolución del IVA por persona: EfectIVA en el Proyecto de ley de rescate económico"},
-  {"id":"r7","c":1,"ty":"Análisis","t":["ss"],"s":"ley","u":"/ley-rescate-economico-pago-seguridad-social/","ti":"Cambio en el pago de seguridad social en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"22 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-patrimonio-normalizacion-ley-rescate-economico/","ti":"¿Qué cambiaría en el impuesto al patrimonio y la normalización con la Ley de Rescate Económico?"},
-  {"id":"r9","c":1,"ty":"Análisis","t":["cripto"],"s":"ley","u":"/tributacion-criptoactivos-ley-rescate-economico/","ti":"Tributación de criptoactivos en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r10","c":1,"ty":"Análisis","f":"2026-11-05","t":["sanciones"],"s":"ley","u":"/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/","ti":"Alivios en sanciones e intereses de la Ley de Rescate: sanciones y TMA"},
-  {"id":"r11","c":1,"ty":"Análisis","f":"2026-10-31","t":["sanciones"],"s":"ley","u":"/sancion-por-no-facturar-ley-rescate-economico/","ti":"Sanción por no facturar y facturas sin requisitos en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r12","c":1,"ty":"Análisis","t":["ruge"],"s":"ley","u":"/ruge-grandes-inversiones-ley-rescate-economico/","ti":"RUGE: grandes inversiones en el Proyecto de Ley de Rescate Económico"},
-  {"id":"r13","c":1,"ty":"Análisis","f":"2026-10-30","t":["derogatorias"],"s":"ley","u":"/derogatorias-ley-rescate-economico/","ti":"Derogatorias de la Ley de Rescate Económico: ¿cuáles no se explican?"},
-  {"id":"r14","c":1,"ty":"Análisis","f":"2026-11-04","up":"6 nov","t":["pn"],"s":"ley","u":"/retencion-fuente-rentas-trabajo-ley-rescate-economico/","ti":"Retención en la fuente sobre rentas de trabajo: qué propone la Ley de Rescate Económico de 2026","d":"Cómo cambiaría la retención sobre rentas de trabajo si se aprueba el proyecto: umbral de 65 UVT y primer tramo del 9 %, con ejemplos.","agregado":"2026-12-13"},
-  {"id":"r15","c":1,"ty":"Análisis","f":"2026-11-04","up":"10 nov","t":["iva","derogatorias"],"s":"ley","u":"/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/","ti":"Cambios en el IVA para tecnología y negocios digitales: Ley de Rescate Económico","d":"El IVA que propone el texto radicado para importaciones de bajo valor, software, nube, internet residencial, vehículos eléctricos y apuestas en línea.","agregado":"2026-12-13"},
+  {"id":"r1","c":1,"ty":"Análisis","f":"2026-10-31","up":"23 dic","t":["*"],"s":"ley","u":"/ley-rescate-economico-principales-cambios/","ti":"Reforma tributaria 2026: análisis técnico de los cambios de la Ley de Rescate Económico","d":"El panorama completo: renta, IVA, seguridad social, patrimonio, normalización, alivios y sanciones."},
+  {"id":"r2","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/tabla-renta-personas-naturales-ley-rescate-economico/","ti":"Nueva tabla de renta para personas naturales en la Ley de Rescate Económico","up":"21 dic"},
+  {"id":"r3","c":1,"ty":"Análisis","t":["pn"],"s":"ley","u":"/reduccion-renta-exenta-laboral-ley-rescate-economico/","ti":"Renta exenta laboral: beneficios que recorta la Ley de Rescate Económico","up":"22 dic"},
+  {"id":"r4","c":1,"ty":"Análisis","up":"23 dic","t":["pj"],"s":"ley","u":"/renta-personas-juridicas-ley-rescate-economico/","ti":"Renta de personas jurídicas con la reforma tributaria 2026 (Ley de Rescate)"},
+  {"id":"r5","c":1,"ty":"Análisis","up":"17 dic","t":["iva"],"s":"ley","u":"/cambios-iva-ley-rescate-economico/","ti":"Cambios en el IVA y propuesta de eliminar la tarifa del 5 % en el Proyecto de Ley de Rescate Económico"},
+  {"id":"r6","c":1,"ty":"Análisis","t":["iva"],"s":"ley","u":"/devolucion-iva-por-persona-efectiva-ley-rescate-economico/","ti":"Devolución del IVA en el Proyecto de Ley de Rescate Económico: así funcionaría EfectIVA","up":"6 nov"},
+  {"id":"r7","c":1,"ty":"Análisis","t":["ss"],"s":"ley","u":"/cambios-en-seguridad-social-con-la-ley-de-rescate-economico/","ti":"Aportes a seguridad social: cambios de la Ley de Rescate Económico","up":"22 dic","d":"La exoneración del artículo 114-1 del ET llega hasta 3 SMLMV y la cotización a salud se vuelve progresiva."},
+  {"id":"r8","c":1,"ty":"Análisis","f":"2026-11-03","up":"23 dic","t":["patrimonio"],"s":"ley","u":"/impuesto-al-patrimonio-en-la-ley-de-rescate-economico/","ti":"Impuesto al patrimonio en la Ley de Rescate Económico: eliminación y normalización en 2027"},
+  {"id":"r9","c":1,"ty":"Análisis","t":["cripto"],"s":"ley","u":"/tributacion-criptoactivos-ley-rescate-economico/","ti":"Tributación de criptoactivos: el nuevo régimen que introduce la Ley de Rescate Económico","up":"22 dic"},
+  {"id":"r10","c":1,"ty":"Análisis","f":"2026-11-05","t":["sanciones"],"s":"ley","u":"/alivios-en-sanciones-e-intereses-de-la-ley-de-rescate/","ti":"Alivios en sanciones e intereses de la Ley de Rescate: sanciones y TMA","up":"22 dic"},
+  {"id":"r11","c":1,"ty":"Análisis","f":"2026-10-31","t":["sanciones"],"s":"ley","u":"/sancion-por-no-facturar-ley-rescate-economico/","ti":"Sanción por no facturar en la Ley de Rescate","up":"21 dic"},
+  {"id":"r12","c":1,"ty":"Análisis","t":["ruge"],"s":"ley","u":"/ruge-grandes-inversiones-ley-rescate-economico/","ti":"Régimen RUGE para grandes inversiones: Ley de Rescate Económico","up":"22 dic"},
+  {"id":"r13","c":1,"ty":"Análisis","f":"2026-10-30","t":["derogatorias"],"s":"ley","u":"/derogatorias-ley-rescate-economico/","ti":"Derogatorias de la Ley de Rescate Económico: ¿cuáles no se explican?","up":"23 dic"},
+  {"id":"r14","c":1,"ty":"Análisis","f":"2026-11-04","up":"22 dic","t":["pn"],"s":"ley","u":"/retencion-fuente-rentas-trabajo-ley-rescate-economico/","ti":"Retención en la fuente sobre rentas de trabajo: cambios contemplados en la Ley de Rescate Económico","d":"La nueva tabla de retención, con tarifa del 9 % desde 65 UVT mensuales, y dos ejemplos con salarios.","agregado":"2026-12-13"},
+  {"id":"r15","c":1,"ty":"Análisis","f":"2026-11-04","up":"17 dic","t":["iva","derogatorias"],"s":"ley","u":"/iva-tecnologia-y-negocios-digitales-ley-rescate-economico/","ti":"Cambios en el IVA para tecnología y negocios digitales: Ley de Rescate Económico","d":"El IVA que propone el texto radicado para importaciones de bajo valor, software, nube, internet residencial, vehículos eléctricos y apuestas en línea.","agregado":"2026-12-13"},
   {"id":"r16","c":1,"ty":"Análisis","f":"2026-12-21","t":["patrimonio"],"s":"ley","u":"/tope-del-ipc-al-predial-ley-de-rescate/","ti":"Tope del IPC al predial: qué propone la Ley de Rescate","d":"El texto conciliado suspendería desde 2027 resoluciones del IGAC sobre actualización catastral y limitaría el alza anual del predial al IPC.","agregado":"2026-12-22"},
-  {"id":"r17","c":1,"ty":"Análisis","f":"2026-12-21","up":"23 dic","t":["ss","pn"],"s":"ley","u":"/retencion-seguridad-social-contratistas-reforma-tributaria/","ti":"Retención de seguridad social a contratistas en la reforma tributaria: cómo prepararse para 2027","d":"Desde el 1 de abril de 2027, el contratante descontaría de los honorarios y pagaría por PILA los aportes de sus contratistas personas naturales.","agregado":"2026-12-22"},
-  {"id":"r18","c":1,"ty":"Análisis","f":"2026-12-22","t":["patrimonio","cripto"],"s":"ley","u":"/normalizacion-tributaria-ley-de-rescate-economico/","ti":"Normalización tributaria: 15 % general y 5 % para criptoactivos con la Ley de Rescate Económico","d":"Cómo se liquidaría el impuesto de normalización: 15 % sobre activos omitidos, 5 % para criptoactivos y plazo hasta el 30 de junio de 2027.","agregado":"2026-12-23"},
-  {"id":"r19","c":1,"ty":"Análisis","f":"2026-12-22","t":["pj","pn"],"s":"ley","u":"/descuento-ica-gmf-ley-rescate-economico/","ti":"ICA y GMF podrán ser descuentos en renta con la Ley de Rescate Económico","d":"El texto aprobado permitiría descontar del impuesto de renta el 50 % del ICA y del GMF en lugar de deducirlos; incluye un ejemplo.","agregado":"2026-12-23"},
-  {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022"},
-  {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %"},
-  {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos"},
+  {"id":"r17","c":1,"ty":"Análisis","f":"2026-12-21","up":"23 dic","t":["ss","pn"],"s":"ley","u":"/aportes-de-contratistas-en-la-ley-de-rescate-economico/","ti":"Retención de seguridad social a contratistas en la reforma tributaria: cómo prepararse para 2027","d":"Desde el 1 de abril de 2027 el contratante descuenta y paga por PILA los aportes de sus contratistas personas naturales.","agregado":"2026-12-22"},
+  {"id":"r18","c":1,"ty":"Análisis","f":"2026-12-22","t":["patrimonio","cripto"],"s":"ley","u":"/normalizacion-tributaria-ley-de-rescate-economico/","ti":"Normalización tributaria: 15 % general y 5 % para criptoactivos con la Ley de Rescate Económico","d":"Cómo se liquida el impuesto de normalización: 15 % sobre activos omitidos, 5 % para criptoactivos y plazo hasta el 30 de junio de 2027.","agregado":"2026-12-23"},
+  {"id":"r19","c":1,"ty":"Análisis","f":"2026-12-22","t":["pj","pn"],"s":"ley","u":"/descuento-ica-gmf-ley-rescate-economico/","ti":"ICA y GMF podrán ser descuentos en renta con la Ley de Rescate Económico","d":"Cómo tomar como descuento en renta el 50 % del ICA y del GMF en lugar de deducirlos, con un ejemplo.","agregado":"2026-12-23"},
+  {"id":"r20","c":1,"ty":"Análisis","f":"2026-12-22","t":["iva"],"s":"ley","u":"/iva-cero-ley-de-rescate/","ti":"IVA Cero en la Ley de Rescate: cómo funciona el no cobro del IVA","d":"El piloto de 12 meses que permite a hogares vulnerables no pagar IVA en sus compras, hasta 3 UVT al mes.","agregado":"2026-12-26"},
+  {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022","up":"17 dic"},
+  {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %","up":"18 dic"},
+  {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos","up":"18 dic"},
   {"id":"n4","c":2,"ty":"Noticia","f":"2026-12-04","up":"9 dic","t":["tramite"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-en-primer-debate-que-aprobaron-las-comisiones-economicas/","ti":"Proyecto de Ley de Rescate Económico en primer debate: ¿qué aprobaron las comisiones económicas?"},
   {"id":"n5","c":2,"ty":"Noticia","f":"2026-12-03","t":["tramite","pj","patrimonio","iva"],"s":"ley","u":"/ponencia-de-la-ley-de-rescate-economico-sobretasa-de-renta-fin-del-patrimonio-y-ajustes-al-iva/","ti":"Ponencia del proyecto de Ley de Rescate Económico: sobretasa de renta, fin del patrimonio y ajustes al IVA"},
   {"id":"n6","c":2,"ty":"Noticia","f":"2026-12-03","t":["iva"],"s":"ley","u":"/ponencia-de-la-ley-de-rescate-economico-propone-pago-diferido-del-iva-para-micro-y-pequenas-empresas/","ti":"Ponencia de la Ley de Rescate Económico propone pago diferido del IVA para micro y pequeñas empresas"},
   {"id":"n7","c":2,"ty":"Noticia","f":"2026-12-03","t":["consumo"],"s":"ley","u":"/ley-de-rescate-economico-plantea-impuesto-del-3-a-remesas-que-llegan-al-pais/","ti":"Ley de Rescate Económico plantea impuesto del 3 % a remesas que llegan al país"},
   {"id":"n8","c":2,"ty":"Noticia","f":"2026-12-02","t":["tramite"],"s":"ley","u":"/lista-la-ponencia-de-la-ley-de-rescate-economico-discusion-comenzara-este-jueves/","ti":"Lista la ponencia de la Ley de Rescate Económico; discusión comenzará este jueves"},
   {"id":"n9","c":2,"ty":"Noticia","f":"2026-11-04","t":["cripto","patrimonio"],"s":"ley","u":"/normalizacion-criptoactivos-5-por-ciento-proyecto-2026/","ti":"Normalización tributaria al 15 % y al 5 % en criptoactivos: esto propone la Ley de Rescate Económico"},
-  {"id":"n10","c":2,"ty":"Noticia","f":"2026-11-05","t":["consumo"],"s":"ley","u":"/impuesto-consumo-licores-cerveza-tabaco-ley-rescate-economico/","ti":"Impuesto al consumo de licores, cerveza y tabaco: ¿qué propone la Ley de Rescate?"},
+  {"id":"n10","c":2,"ty":"Noticia","f":"2026-11-05","t":["consumo","iva"],"s":"ley","u":"/impuesto-consumo-licores-cerveza-tabaco-ley-rescate-economico/","ti":"Impuesto al consumo de licores, cerveza y tabaco: cambios con la Ley de Rescate Económico","up":"23 dic"},
   {"id":"n11","c":2,"ty":"Noticia","f":"2026-12-09","up":"18 dic","t":["tramite"],"s":"ley","u":"/seguimiento-al-tramite-de-la-ley-de-rescate-minuto-a-minuto/","ti":"Seguimiento al trámite de la Ley de Rescate minuto a minuto","d":"Sigue el avance del proyecto en el Congreso con los titulares de los medios, actualizados cada 30 minutos.","agregado":"2026-12-11"},
-  {"id":"n12","c":2,"ty":"Noticia","f":"2026-12-10","t":["pj","pn","sanciones"],"s":"ley","u":"/regimen-simple-reforma-tributaria-2026/","ti":"¿Qué cambiaría en el régimen simple con la reforma tributaria aprobada en primer debate?","d":"Cambios que la ponencia propone al régimen simple: tope de ingresos, tarifas, anticipos, inscripción de oficio y sanción por no declarar.","agregado":"2026-12-11"},
+  {"id":"n12","c":2,"ty":"Noticia","f":"2026-12-10","t":["pj","pn","sanciones"],"s":"ley","u":"/cambios-al-regimen-simple-con-la-ley-de-rescate-economico-para-2027/","ti":"Cambios al régimen simple con la Ley de Rescate Económico para 2027","d":"Nuevo tope de ingresos, tarifas más altas en varias actividades, otras exclusiones y más control de la DIAN.","agregado":"2026-12-11","up":"23 dic"},
   {"id":"n13","c":2,"ty":"Noticia","f":"2026-11-04","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radica-mensaje-de-urgencia-para-acelerar-la-ley-de-rescate-economico-en-el-congreso/","ti":"Gobierno Nacional radica mensaje de urgencia para acelerar Ley de Rescate Económico en el Congreso","d":"El Gobierno pidió trámite de urgencia para que las comisiones económicas debatieran el proyecto en sesiones conjuntas.","agregado":"2026-12-11"},
-  {"id":"n14","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva"],"s":"ley","u":"/reforma-tributaria-2026-vehiculos-hibridos-electricos/","ti":"¿Qué beneficios tributarios de los vehículos híbridos y eléctricos modificaría la reforma tributaria?","d":"La ponencia subiría el IVA de algunos vehículos híbridos y eléctricos y quitaría la exclusión de la Ley 1715 para livianos particulares.","agregado":"2026-12-12"},
+  {"id":"n14","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva"],"s":"ley","u":"/reforma-tributaria-2026-vehiculos-hibridos-electricos/","ti":"¿Qué beneficios tributarios de los vehículos híbridos y eléctricos modificaría la reforma tributaria?","d":"La ponencia subiría el IVA de algunos vehículos híbridos y eléctricos y quitaría la exclusión de la Ley 1715 para livianos particulares.","agregado":"2026-12-12","up":"17 dic"},
   {"id":"n15","c":2,"ty":"Noticia","f":"2026-12-11","t":["iva","derogatorias"],"s":"ley","u":"/ley-de-rescate-economico-cambios-propuestos-en-el-iva-al-software-en-la-nube/","ti":"Ley de Rescate Económico: cambios propuestos en el IVA al software en la nube","d":"El proyecto derogaría exclusiones del artículo 476 del ET, y la nube, el hosting y cierto software quedarían gravados al 19 %.","agregado":"2026-12-12"},
   {"id":"n16","c":2,"ty":"Noticia","f":"2026-12-01","t":["tramite","iva","pj","ss","consumo"],"s":"ley","u":"/acuerdo-por-la-ley-de-rescate-economico-gobierno-y-congreso-eliminan-iva-a-la-canasta-familiar-y-gravan-a-grandes-empresas/","ti":"Acuerdo por la Ley de Rescate Económico: Gobierno y Congreso eliminan IVA a la canasta familiar y gravan a grandes empresas","d":"El acuerdo previo a la ponencia de primer debate: qué IVA se descartó y cómo se compensaría el recaudo con las grandes empresas.","agregado":"2026-12-12"},
   {"id":"n17","c":2,"ty":"Noticia","f":"2026-10-30","up":"6 nov","t":["pn"],"s":"ley","u":"/ley-de-rescate-economico-propone-bajar-umbral-del-impuesto-de-renta-y-mas-personas-naturales-pagarian/","ti":"Ley de Rescate Económico propone bajar umbral del impuesto de renta y más personas naturales pagarían","d":"El texto radicado bajaría el tramo exento de 1.090 a 720 UVT y crearía una tarifa inicial del 9 %.","agregado":"2026-12-13"},
-  {"id":"n18","c":2,"ty":"Noticia","f":"2026-11-05","up":"6 nov","t":["consumo"],"s":"ley","u":"/impuesto-a-las-bebidas-azucaradas-en-2028-cambios-del-proyecto-de-ley-de-rescate-economico/","ti":"Impuesto a las bebidas azucaradas en 2028: cambios del Proyecto de Ley de Rescate Económico","d":"El texto radicado renombraría el tributo, gravaría también las bebidas con edulcorante y subiría las tarifas por 100 ml desde 2028.","agregado":"2026-12-14"},
+  {"id":"n18","c":2,"ty":"Noticia","f":"2026-11-05","up":"22 dic","t":["consumo"],"s":"ley","u":"/impuesto-bebidas-azucaradas-ley-rescate-economico/","ti":"Bebidas azucaradas en la Ley de Rescate Económico: tarifas para 2027 y 2028","d":"Tarifas transitorias para 2027, tarifas de $45 y $76 por cada 100 ml desde 2028 y tarifa fija para concentrados y polvos.","agregado":"2026-12-14"},
   {"id":"n19","c":2,"ty":"Noticia","f":"2026-10-30","up":"6 nov","t":["iva"],"s":"ley","u":"/ley-de-rescate-economico-crearia-efectiva-nuevo-modelo-de-devolucion-para-mitigar-el-golpe-del-iva-al-19/","ti":"Ley de Rescate Económico crearía EfectIVA; nuevo modelo de devolución para mitigar el golpe del IVA al 19 %","d":"El texto radicado devolvería a hogares de menores ingresos entre el 30 % y el 100 % del IVA pagado, desde 2028.","agregado":"2026-12-14"},
   {"id":"n20","c":2,"ty":"Noticia","f":"2026-12-15","t":["tramite","iva","ss","consumo"],"s":"ley","u":"/ley-de-rescate-economico-avanza-a-segundo-debate-con-161-articulos-y-cambios-en-impuestos-salud-y-energia/","ti":"Ley de Rescate Económico avanza a segundo debate con 161 artículos y cambios en impuestos, salud y energía","d":"La ponencia para plenarias: 161 artículos, contribución del sector eléctrico desde julio de 2027, aportes a salud y nueva fecha para la cerveza.","agregado":"2026-12-16"},
   {"id":"n21","c":2,"ty":"Noticia","f":"2026-12-15","t":["pj","pn"],"s":"ley","u":"/retenciones-en-el-rst-reforma-tributaria/","ti":"Reforma tributaria: 3 posibles cambios en retenciones para contribuyentes del RST","d":"El proyecto tocaría el artículo 911 del ET: autorretenciones de proveedores, pagos a no residentes y reintegro de retenciones indebidas en el régimen simple.","agregado":"2026-12-16"},
   {"id":"n22","c":2,"ty":"Noticia","f":"2026-12-14","up":"15 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-reforma-tributaria/","ti":"¿Los CDT tendrán impuesto con la reforma tributaria? Lo que cambia con el componente inflacionario","d":"El texto aprobado en primer debate derogaría las normas que dejan fuera de la renta el componente inflacionario de los rendimientos financieros.","agregado":"2026-12-16"},
   {"id":"n23","c":2,"ty":"Noticia","f":"2026-12-16","t":["iva","consumo"],"s":"ley","u":"/impuesto-a-las-apuestas-por-internet/","ti":"¿Hasta cuándo rige el impuesto nacional al consumo a los juegos de suerte y azar por internet?","d":"Vigencia del impuesto al consumo sobre juegos de azar en línea, que el proyecto propone gravar con IVA del 19 %.","agregado":"2026-12-17"},
-  {"id":"n24","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-independientes/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores independientes en 2027?","d":"Qué cambiaría para independientes con el texto aprobado en primer debate: tabla de renta, rentas exentas, retención y tope para declarar.","agregado":"2026-12-18"},
+  {"id":"n24","c":2,"ty":"Noticia","f":"2026-12-17","t":["pn","ss"],"s":"ley","u":"/ley-de-rescate-economico-para-independientes-renta-y-retencion/","ti":"Ley de Rescate Económico para independientes: cambios en renta y retención para 2027","d":"Tabla de renta, rentas exentas, retención y tope para declarar, con la decisión de restar costos o tomar el 25 % exento.","agregado":"2026-12-18","up":"23 dic"},
   {"id":"n25","c":2,"ty":"Noticia","f":"2026-12-18","t":["tramite","iva","consumo","ss","pj"],"s":"ley","u":"/senado-aprueba-la-ley-de-rescate-economico-con-alzas-en-licores-cigarrillos-salud-y-renta/","ti":"Senado aprueba la Ley de rescate económico con alzas en licores, cigarrillos, salud y renta","d":"Lo que aprobó la plenaria del Senado: IVA del 19 % a licores, impuestos a cerveza y cigarrillos, aportes a salud y sobretasa de renta.","agregado":"2026-12-19"},
   {"id":"n26","c":2,"ty":"Noticia","f":"2026-12-17","t":["tramite","consumo","ss"],"s":"ley","u":"/ley-de-rescate-economico-congreso-hunde-cambios-al-soat-combustibles-y-cajas-de-compensacion/","ti":"Ley de rescate económico: Congreso hunde cambios al SOAT, combustibles y cajas de compensación","d":"Los primeros artículos que se cayeron en las plenarias: SOAT, precios de combustibles y cajas de compensación, y cómo baja la meta de recaudo.","agregado":"2026-12-19"},
   {"id":"n27","c":2,"ty":"Noticia","f":"2026-12-18","t":["iva"],"s":"ley","u":"/iva-del-5-para-la-nube-y-el-software-desde-2028/","ti":"Reforma Tributaria: IVA del 5 % para la nube y el software desde 2028","d":"El artículo 148 del texto del Senado pasaría la nube, el hosting y cierto software de excluidos a IVA del 5 % desde 2028.","agregado":"2026-12-19"},
-  {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","up":"22 dic","t":["pn","ss"],"s":"ley","u":"/reforma-tributaria-para-asalariados/","ti":"¿Cómo afectaría la reforma tributaria a los trabajadores asalariados en 2027?","d":"Qué cambiaría para asalariados con el texto aprobado en primer debate: tabla de renta, dependientes y aportes a salud, con un caso práctico.","agregado":"2026-12-19"},
+  {"id":"n28","c":2,"ty":"Noticia","f":"2026-12-17","up":"22 dic","t":["pn","ss"],"s":"ley","u":"/ley-de-rescate-economico-para-asalariados/","ti":"¿Cómo afecta la reforma tributaria 2026 a los trabajadores asalariados?","d":"Tabla de renta, dependientes y aportes a salud para asalariados, con un caso práctico.","agregado":"2026-12-19"},
   {"id":"n29","c":2,"ty":"Noticia","f":"2026-12-16","t":["tramite"],"s":"ley","u":"/gobierno-convoca-a-sesiones-extras-hasta-el-21-de-diciembre-para-tramitar-ley-de-rescate-economico/","ti":"Gobierno convoca a sesiones extras hasta el 21 de diciembre para tramitar Ley de rescate económico","d":"El Decreto 1948 de 2026 convocó sesiones extraordinarias del 17 al 21 dic para terminar el segundo debate del proyecto.","agregado":"2026-12-19"},
   {"id":"n30","c":2,"ty":"Noticia","f":"2026-10-29","up":"6 nov","t":["tramite"],"s":"ley","u":"/gobierno-nacional-radico-ley-de-rescate-economico-ante-el-congreso-para-frenar-el-deficit-fiscal/","ti":"Gobierno Nacional radicó Ley de Rescate Económico ante el Congreso para frenar el déficit fiscal","d":"La radicación del proyecto en la Cámara el 29 oct y el ajuste fiscal que buscaba el Gobierno para 2027.","agregado":"2026-12-19"},
   {"id":"n31","c":2,"ty":"Noticia","f":"2026-12-21","t":["tramite","pn","pj","iva","consumo","patrimonio","ruge"],"s":"ley","u":"/congreso-aprueba-conciliacion-de-la-ley-de-rescate-economico-sin-impuesto-al-patrimonio-y-la-deja-lista-para-sancion-presidencial/","ti":"Congreso aprueba conciliación de la Ley de Rescate Económico sin impuesto al patrimonio y la deja lista para sanción presidencial","d":"Lo que quedó en el texto conciliado: tabla de renta, dependientes, impuestos a licores y cigarrillos, sobretasa, RUGE y lo que se cayó.","agregado":"2026-12-22"},
-  {"id":"n32","c":2,"ty":"Noticia","f":"2026-12-21","t":["pj","iva","ss","ruge","patrimonio"],"s":"ley","u":"/cambios-para-empresarios-ley-de-rescate-economico/","ti":"Reforma tributaria 2026 para empresarios: qué establece la Ley de Rescate","d":"Para empresas traería: fin del impuesto al patrimonio, RUGE, sobretasas de renta, menor exoneración de aportes e IVA del 19 % a celulares y computadores.","agregado":"2026-12-22"},
+  {"id":"n32","c":2,"ty":"Noticia","f":"2026-12-21","t":["pj","iva","ss","ruge","patrimonio"],"s":"ley","u":"/cambios-para-empresarios-ley-de-rescate-economico/","ti":"Reforma tributaria 2026 para empresarios: qué establece la Ley de Rescate","d":"Fin del impuesto al patrimonio, RUGE, sobretasas de renta, menor exoneración de aportes, IVA del 19 % en equipos y calendario de fechas clave.","agregado":"2026-12-22"},
   {"id":"n33","c":2,"ty":"Noticia","f":"2026-12-21","t":["pn","patrimonio"],"s":"ley","u":"/reforma-tributaria-2026-mascotas-en-el-patrimonio-quedarian-excluidas/","ti":"Reforma tributaria 2026: mascotas en el patrimonio quedarían excluidas","d":"Los animales de compañía o de apoyo emocional saldrían del patrimonio bruto de las personas naturales; los de explotación económica seguirían.","agregado":"2026-12-22"},
-  {"id":"n34","c":2,"ty":"Noticia","f":"2026-12-22","t":["sanciones","pn"],"s":"ley","u":"/cambios-procedimiento-tributario-reforma-tributaria/","ti":"Reforma tributaria 2026: cambios en procedimiento tributario, sanciones y delitos","d":"Cambios del texto conciliado en procedimiento, sanciones y delitos; la derogatoria del componente inflacionario de los rendimientos financieros no quedó.","agregado":"2026-12-23"},
-  {"id":"n35","c":2,"ty":"Noticia","f":"2026-12-22","t":["ss"],"s":"ley","u":"/pagos-seguridad-social-ley-rescate-economico/","ti":"Aportes a seguridad social: cambios de la Ley de Rescate Económico","d":"Desde 2027, la exoneración del artículo 114-1 del ET se limitaría a salarios de hasta 3 SMMLV y la cotización a salud sería progresiva.","agregado":"2026-12-23"},
-  {"id":"n36","c":2,"ty":"Noticia","f":"2026-12-21","up":"22 dic","t":["pj","pn"],"s":"ley","u":"/cambios-al-regimen-simple-con-la-ley-de-rescate-economico-para-2027/","ti":"Cambios al régimen simple con la Ley de Rescate Económico para 2027","d":"Desde 2027 el régimen simple tendría nuevo tope de ingresos, tarifas más altas en varias actividades, nuevas exclusiones y más control de la DIAN.","agregado":"2026-12-23"},
+  {"id":"n34","c":2,"ty":"Noticia","f":"2026-12-22","t":["sanciones","pn"],"s":"ley","u":"/procedimiento-tributario-en-la-ley-de-rescate-economico/","ti":"Reforma tributaria 2026: cambios en procedimiento tributario, sanciones y delitos","d":"Cambios del texto conciliado en procedimiento, sanciones y delitos; la derogatoria del componente inflacionario de los rendimientos financieros no quedó.","agregado":"2026-12-23","up":"23 dic"},
+  {"id":"n35","c":2,"ty":"Noticia","f":"2026-12-22","t":["ss"],"s":"ley","u":"/cambios-en-seguridad-social-con-la-ley-de-rescate-economico/","ti":"Aportes a seguridad social: cambios de la Ley de Rescate Económico","d":"La exoneración del artículo 114-1 del ET llega hasta 3 SMLMV y la cotización a salud se vuelve progresiva.","agregado":"2026-12-23"},
+  {"id":"n36","c":2,"ty":"Noticia","f":"2026-12-21","up":"23 dic","t":["pj","pn"],"s":"ley","u":"/cambios-al-regimen-simple-con-la-ley-de-rescate-economico-para-2027/","ti":"Cambios al régimen simple con la Ley de Rescate Económico para 2027","d":"Nuevo tope de ingresos, tarifas más altas en varias actividades, otras exclusiones y más control de la DIAN.","agregado":"2026-12-23"},
   {"id":"n37","c":2,"ty":"Noticia","f":"2026-12-22","up":"23 dic","t":["pn","derogatorias"],"s":"ley","u":"/componente-inflacionario-en-la-ley-de-rescate-economico/","ti":"Componente inflacionario en la Ley de Rescate Económico: ¿qué pasó con los CDT?","d":"El texto conciliado no incluyó la derogatoria del componente inflacionario de los rendimientos financieros: en qué momento se cayó y quiénes conservan el beneficio.","agregado":"2026-12-24"},
   {"id":"n38","c":2,"ty":"Noticia","f":"2026-12-22","t":["iva"],"s":"ley","u":"/base-gravable-del-iva-intereses-de-financiacion/","ti":"Reforma tributaria: cambios en la base gravable del IVA por intereses de financiación","d":"El texto aprobado sacaría de la base del IVA los intereses de ventas a crédito financiadas por el vendedor, hasta 50 UVT anuales por persona.","agregado":"2026-12-24"},
   {"id":"n39","c":2,"ty":"Noticia","f":"2026-12-23","t":["consumo"],"s":"ley","u":"/impuesto-al-carbono-plasticos-ley-de-rescate/","ti":"Impuesto al carbono a plásticos, hidrógeno y asfaltos en la Ley de Rescate","d":"El texto aprobado por el Congreso ampliaría el impuesto al carbono a las emisiones de plásticos, hidrógeno y asfaltos, sean nacionales o importados.","agregado":"2026-12-24"},
@@ -448,7 +1143,7 @@
   {"id":"e5","c":4,"ty":"Reportaje","f":"2026-11-18","up":"19 nov","t":["ss"],"s":"ley","u":"/ibc-de-independientes-que-propone-la-ley-de-rescate-economico-para-los-aportes-a-salud/","ti":"IBC de independientes: ¿qué propone la Ley de Rescate Económico para los aportes a salud?","d":"Juan Fernando Mejía explica la tabla de cotización a salud por salarios mínimos del artículo 21 y cómo se aplicaría sobre el IBC.","agregado":"2026-12-16"},
   {"id":"g1","c":6,"ty":"Guía","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Guía de la Ley de Rescate Económico en 12 bloques","d":"Del trámite y panorama a las derogatorias: renta, IVA y EfectIVA, seguridad social, patrimonio, criptoactivos, alivios, RUGE y más."},
   {"id":"q1","c":7,"ty":"Autodiagnóstico","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Autodiagnóstico de cinco preguntas","d":"Está dentro de la Ruta de Actualización de la Ley de Rescate."},
-  {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de rescate económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia, disponible en la Ruta de Actualización."},
+  {"id":"c1","c":8,"ty":"Conferencia","t":["tramite"],"s":"ley","u":"https://academia.actualicese.com/courses/proyecto-de-rescate-economico-2026-lo-que-viene-en-impuestos-y-como-prepararse/","ti":"Ley de Rescate Económico 2026: lo que viene en impuestos y cómo prepararse","d":"Conferencia de la Academia Actualícese."},
   {"id":"c2","c":8,"ty":"Video","t":["iva","consumo","sanciones"],"s":"ley","u":"/reforma-tributaria/","ti":"Proyecto de Ley 477 de 2026: IVA, impuestos al consumo, alivios tributarios y más","d":"Video disponible en la Ruta de Actualización."},
   {"id":"c3","c":8,"ty":"Conferencia","f":"2026-11-17","t":["pj","ss","iva","ruge"],"s":"ley","u":"/conferencia-cambios-para-personas-juridicas-propuestos-en-el-proyecto-de-ley-de-rescate-economico/","ti":"[Conferencia] Cambios para personas jurídicas propuestos en el Proyecto de Ley de Rescate Económico","d":"Miguel Ángel Acero repasa lo que el texto radicado cambiaría a las sociedades: tarifa de renta, aportes, IVA, RUGE y alivios.","agregado":"2026-12-11"},
   {"id":"c4","c":8,"ty":"Conferencia","f":"2026-11-17","up":"18 nov","t":["pn","patrimonio","iva","ss"],"s":"ley","u":"/conferencia-renta-de-personas-naturales-bajo-la-ley-de-rescate-economico-tarifas-y-cambios-propuestos/","ti":"[Conferencia] Renta de personas naturales bajo la Ley de Rescate Económico: tarifas y cambios propuestos","d":"Miguel Ángel García López repasa tarifas, renta exenta laboral, retención, patrimonio y aportes a seguridad social del texto radicado.","agregado":"2026-12-13"},
@@ -460,10 +1155,10 @@
   {"id":"k3","c":10,"ty":"Curso","f":"2026-11-18","t":[],"s":"comp","u":"/masterclass-inteligencia-artificial-aplicada-a-la-planeacion-tributaria-2027/","ti":"[Masterclass] Inteligencia Artificial Aplicada a la Planeación Tributaria 2027","d":"Taller de cuatro horas, en vivo y con grabación, para planear 2027 con IA y modelar como escenarios los cambios aún en debate.","agregado":"2026-12-15"},
   {"id":"t1","c":12,"ty":"Formato","f":"2026-12-03","t":["derogatorias","tramite"],"s":"ley","u":"/cuadro-tematico-normas-afectadas-por-el-proyecto-de-reforma-tributaria-2026-ley-de-rescate-economico/","ti":"[Cuadro temático] Normas afectadas por el proyecto de reforma tributaria 2026 Ley de Rescate Económico"},
   {"id":"a1","c":14,"ty":"Asistente","t":[],"s":"comp","u":"/santi-actualicese/","ti":"Santi: ayuda al instante","d":"El asistente de ayuda de Actualícese."},
-  {"id":"s1","c":15,"ty":"Herramienta web","t":["pn","pj","ss","patrimonio","iva","consumo","sanciones"],"s":"ley","u":"/simulador-comparativo-ley-rescate-economico-2026/","ti":"Simulador comparativo de la Ley de Rescate Económico 2026","d":"Compara la norma vigente con el proyecto en renta, salud, patrimonio, IVA, consumo y sanciones. No guarda tus datos."},
-  {"id":"s2","c":15,"ty":"Calculadora","t":[],"s":"comp","u":"/convertidor-uvt/","ti":"Convertidor UVT","d":"Las cifras del proyecto vienen en UVT: pásalas a pesos."},
+  {"id":"s1","c":15,"ty":"Herramienta web","t":["pn","pj","ss","patrimonio","iva","consumo","sanciones"],"s":"ley","u":"/simulador-comparativo-ley-rescate-economico-2026/","ti":"Simulador comparativo de la Ley de Rescate Económico 2026","d":"Compara las reglas anteriores con las de la ley y simula el caso en pesos: renta, salud, IVA, consumo, sanciones y alivios.","e":"ley"},
+  {"id":"s2","c":15,"ty":"Calculadora","t":[],"s":"comp","u":"/convertidor-uvt/","ti":"Convertidor UVT","d":"Las cifras de la ley vienen en UVT: pásalas a pesos."},
   {"id":"x1","c":17,"ty":"Experto","t":[],"s":"comp","u":"/asesoria/","ti":"AsesorIA: continúa la conversación con un experto","d":"Desde AsesorIA puedes pasar tu consulta a un experto."},
-  {"id":"ia1","c":18,"ty":"Modelo IA","t":["*"],"s":"ley","u":"/asesoria/","ti":"Modelo de IA Reforma Tributaria 2026","d":"Disponible entre los Modelos IA de AsesorIA."},
+  {"id":"ia1","c":18,"ty":"Modelo IA","t":["*"],"s":"ley","u":"/asesoria/","ti":"Modelo de IA Reforma Tributaria 2026","d":"Disponible entre los Modelos IA de AsesorIA.","e":"ley"},
   {"id":"p1","c":19,"ty":"Asistencia","t":[],"s":"comp","u":"/usa-al-maximo-tu-suscripcion/#agenda","ti":"Agenda una asistencia personalizada","d":"Para sacarle el máximo provecho a tu suscripción."},
   {"id":"ru","c":20,"ty":"Ruta","f":"2026-12-03","t":["*"],"s":"ley","u":"/reforma-tributaria/","ti":"Ruta de Actualización de la Ley de Rescate Económico"}
  ]
