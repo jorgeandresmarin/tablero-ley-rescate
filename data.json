@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días).",
- "verificado": "2026-12-26T05:10:00-05:00",
+ "verificado": "2026-12-27T05:08:00-05:00",
  "aviso": {
   "tono": "exito",
   "titulo": "Ya es ley: Ley 2646 de 2026.",
@@ -69,6 +69,16 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-27",
+   "texto": "Sin cambios en el trámite ni recursos nuevos. Aún no vemos la publicación de la Ley 2646 de 2026 en el Diario Oficial, desde la que rige, salvo las medidas con fecha propia en 2027 y 2028.",
+   "enlaces": [
+    {
+     "texto": "La República: el calendario de los nuevos impuestos",
+     "url": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-26",
    "texto": "1 recurso agregado: la nota de Actualícese sobre la sanción de la Ley 2646 de 2026, que enlaza el texto firmado publicado por Presidencia. Sin cambios en el trámite: aún no vemos la publicación en el Diario Oficial, desde la que rige la ley, salvo las medidas con fecha propia.",
