@@ -1,6 +1,6 @@
 {
  "_leeme": "Datos del Tablero Ley de Rescate Económico. La página (index.html) solo lee este archivo. Campos de cada recurso: id (único y estable; no cambiar ni borrar ids existentes), c (tipo de recurso del cuadrante, 1 a 20), ty (tipo de pieza: Análisis, Noticia, Reportaje, Formato, Guía, Autodiagnóstico, Conferencia, Video, Curso, Consultorio, Boletín, Herramienta web, Calculadora, Modelo IA, Asistente, Experto, Asistencia, Ruta), f (fecha de publicación AAAA-MM-DD, opcional), up (texto corto de última actualización, opcional), t (temas: tramite, pn, pj, iva, ss, patrimonio, cripto, sanciones, ruge, consumo, derogatorias; ['*'] = todos; [] = ninguno), s (ley = sobre la Ley de Rescate; comp = complementario), u (ruta en actualicese.com que empieza por / o URL completa https de actualicese.com o academia.actualicese.com), ti (título exacto), d (descripción corta, opcional), agregado (AAAA-MM-DD en que la tarea diaria lo agregó; marca «Nuevo» 7 días). e (opcional): «ley» = ya refleja el texto final, «antes» = publicado antes; si falta, se deduce de la fecha más reciente entre f y up (desde el 21 dic 2026 = texto final). El seguimiento diario terminó el 27 dic 2026, con la ley ya sancionada como Ley 2646 de 2026: el campo «cierre» marca el tablero como texto definitivo.",
- "verificado": "2026-12-27T08:19:00-05:00",
+ "verificado": "2026-12-29T06:37:00-05:00",
  "cierre": {
   "fecha": "2026-12-27",
   "ley": "Ley 2646 de 2026",
@@ -75,6 +75,20 @@
   }
  },
  "novedades": [
+  {
+   "fecha": "2026-12-29",
+   "texto": "Revisión adicional después del cierre: 2 recursos agregados, sobre la renta exenta laboral del 25 % para 2027 y el IVA exento para reponer vehículos de transporte. Sin cambios en la Ley 2646 de 2026.",
+   "enlaces": [
+    {
+     "texto": "Renta de trabajo exenta del 25 % para 2027",
+     "url": "https://actualicese.com/renta-trabajo-exenta-vigente/"
+    },
+    {
+     "texto": "IVA exento para vehículos de transporte",
+     "url": "https://actualicese.com/iva-exento-vehiculos-transporte-ley-rescate-economico/"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-27",
    "texto": "Cierre del seguimiento: la Ley de Rescate Económico quedó como Ley 2646 de 2026, sancionada el 24 dic. El tablero deja de buscar cambios y queda con el texto definitivo.",
@@ -1093,6 +1107,8 @@
   {"id":"r18","c":1,"ty":"Análisis","f":"2026-12-22","t":["patrimonio","cripto"],"s":"ley","u":"/normalizacion-tributaria-ley-de-rescate-economico/","ti":"Normalización tributaria: 15 % general y 5 % para criptoactivos con la Ley de Rescate Económico","d":"Cómo se liquida el impuesto de normalización: 15 % sobre activos omitidos, 5 % para criptoactivos y plazo hasta el 30 de junio de 2027.","agregado":"2026-12-23"},
   {"id":"r19","c":1,"ty":"Análisis","f":"2026-12-22","t":["pj","pn"],"s":"ley","u":"/descuento-ica-gmf-ley-rescate-economico/","ti":"ICA y GMF podrán ser descuentos en renta con la Ley de Rescate Económico","d":"Cómo tomar como descuento en renta el 50 % del ICA y del GMF en lugar de deducirlos, con un ejemplo.","agregado":"2026-12-23"},
   {"id":"r20","c":1,"ty":"Análisis","f":"2026-12-22","t":["iva"],"s":"ley","u":"/iva-cero-ley-de-rescate/","ti":"IVA Cero en la Ley de Rescate: cómo funciona el no cobro del IVA","d":"El piloto de 12 meses que permite a hogares vulnerables no pagar IVA en sus compras, hasta 3 UVT al mes.","agregado":"2026-12-26"},
+  {"id":"r21","c":1,"ty":"Análisis","f":"2026-12-28","t":["pn"],"s":"ley","u":"/renta-trabajo-exenta-vigente/","ti":"Esta es la renta de trabajo exenta del 25 % en Colombia para 2027","d":"Cómo se aplica desde 2027 el 25 % exento de las rentas de trabajo, ahora limitado a 630 UVT al año.","agregado":"2026-12-29"},
+  {"id":"r22","c":1,"ty":"Análisis","f":"2026-12-21","t":["iva"],"s":"ley","u":"/iva-exento-vehiculos-transporte-ley-rescate-economico/","ti":"IVA exento para vehículos de transporte: qué propone la reforma tributaria de 2026","d":"La exención de IVA que permitiría a pequeños transportadores reponer hasta dos vehículos de pasajeros o carga al desintegrar el anterior.","agregado":"2026-12-29"},
   {"id":"n1","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tributacion-sobre-dividendos-reforma-tributaria-2026/","ti":"Reforma tributaria: la tributación sobre dividendos retomaría el esquema vigente hasta 2022","up":"17 dic"},
   {"id":"n2","c":2,"ty":"Noticia","f":"2026-12-09","t":["pj"],"s":"ley","u":"/tasa-minima-tributacion-ley-rescate-2026/","ti":"Ley de rescate propone limitar la tasa mínima de tributación y crear una nueva sobretasa del 5 %","up":"18 dic"},
   {"id":"n3","c":2,"ty":"Noticia","f":"2026-12-09","t":["pn"],"s":"ley","u":"/obligados-declarar-renta-proyecto-ley-rescate-2026/","ti":"Obligados a declarar renta: la ley de rescate reduciría el tope de ingresos brutos","up":"18 dic"},
@@ -1134,7 +1150,7 @@
   {"id":"n39","c":2,"ty":"Noticia","f":"2026-12-23","t":["consumo"],"s":"ley","u":"/impuesto-al-carbono-plasticos-ley-de-rescate/","ti":"Impuesto al carbono a plásticos, hidrógeno y asfaltos en la Ley de Rescate","d":"El texto aprobado por el Congreso ampliaría el impuesto al carbono a las emisiones de plásticos, hidrógeno y asfaltos, sean nacionales o importados.","agregado":"2026-12-24"},
   {"id":"n40","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/pago-diferido-iva-microempresas-reforma-tributaria-2026/","ti":"Pago diferido del IVA para microempresas según la reforma tributaria 2026","d":"El artículo 142 permite aplazar el pago del IVA en ventas a crédito de microempresas, aunque el impuesto se causa con la factura.","agregado":"2026-12-25"},
   {"id":"n41","c":2,"ty":"Noticia","f":"2026-12-24","t":["iva"],"s":"ley","u":"/iva-compras-shein-temu-amazon-reforma-tributaria-2026/","ti":"IVA en compras de Shein, Temu y Amazon de hasta USD 200 con la reforma tributaria 2026","d":"Qué cambia en el IVA de las compras al exterior de hasta USD 200, desde cuándo aplica y qué pasa con los pedidos en camino.","agregado":"2026-12-25"},
-  {"id":"n42","c":2,"ty":"Noticia","f":"2026-12-25","t":["tramite","patrimonio","ss","sanciones"],"s":"ley","u":"/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/","ti":"Presidente Abelardo De La Espriella sancionó la Ley 2646 de 2026: la reforma tributaria y de ajuste fiscal","d":"Resume la sanción del 24 dic: recortes de gasto, aportes a salud, fin del impuesto al patrimonio desde 2027 y alivios con la DIAN.","agregado":"2026-12-26"},
+  {"id":"n42","c":2,"ty":"Noticia","f":"2026-12-25","up":"28 dic","t":["tramite","patrimonio","ss","sanciones"],"s":"ley","u":"/presidente-abelardo-de-la-espriella-sanciono-la-ley-2646-de-2026-la-reforma-tributaria-y-de-ajuste-fiscal/","ti":"Presidente Abelardo De La Espriella sancionó la Ley 2646 de 2026: la reforma tributaria y de ajuste fiscal","d":"Resume la sanción del 24 dic: recortes de gasto, aportes a salud, fin del impuesto al patrimonio desde 2027 y alivios con la DIAN.","agregado":"2026-12-26"},
   {"id":"b1","c":3,"ty":"Boletín","t":[],"s":"comp","u":"/boletines/","ti":"Boletín diario Actualícese HOY","d":"Recibe en tu correo lo último que publica Actualícese."},
   {"id":"e1","c":4,"ty":"Reportaje","f":"2026-10-30","up":"14 nov","t":["tramite","pn","pj"],"s":"ley","u":"/implicaciones-del-proyecto-de-ley-de-rescate-economico-para-contadores-empresarios-y-contribuyentes/","ti":"Implicaciones del proyecto de Ley de Rescate Económico para contadores, empresarios y contribuyentes"},
   {"id":"e2","c":4,"ty":"Análisis","f":"2026-12-04","t":["pj"],"s":"ley","u":"/proyecto-de-ley-de-rescate-economico-para-personas-juridicas-claves-para-el-contador/","ti":"Proyecto de Ley de Rescate Económico para personas jurídicas: claves para el contador"},
